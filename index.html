@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muhammad Talha Khalid - Integration & Backend Engineer | MuleSoft Certified</title>
-  <meta name="description" content="Muhammad Talha Khalid is an Integration & Backend Engineer and MuleSoft Certified Developer specialising in Python, FastAPI, MuleSoft, AWS, and Salesforce. Founder of Kinlyze. Based in Lahore, Pakistan.">
-  <meta name="keywords" content="Muhammad Talha Khalid, Integration Engineer, Backend Engineer, MuleSoft Developer, MuleSoft Certified, Python Developer, FastAPI, Salesforce Integration, AWS, Kinlyze, Lahore Pakistan">
+  <title>Muhammad Talha Khalid - Senior Integration Consultant | MuleSoft Certified</title>
+  <meta name="description" content="Muhammad Talha Khalid is a Senior Integration Consultant and MuleSoft Certified Developer building event-driven, API-led integrations across Salesforce, Oracle, SAP, Stripe, and Azure. Founder of Kinlyze. Based in Lahore, Pakistan.">
+  <meta name="keywords" content="Muhammad Talha Khalid, Senior Integration Consultant, Integration Engineer, MuleSoft Developer, MuleSoft Certified, Salesforce Integration, Oracle, SAP, Azure, Python Developer, FastAPI, Kinlyze, MuleScope, Lahore Pakistan">
   <meta name="author" content="Muhammad Talha Khalid">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0a0a0f">
@@ -13,14 +13,14 @@
 
   <!-- Favicon -->
   <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
-  <link rel="alternate icon" href="assets/images/logo.ico">
-  <link rel="apple-touch-icon" href="assets/images/my-avatar.png">
+  <link rel="alternate icon" href="assets/images/logo.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" sizes="180x180">
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Muhammad Talha Khalid">
-  <meta property="og:title" content="Muhammad Talha Khalid - Integration & Backend Engineer">
-  <meta property="og:description" content="Integration & Backend Engineer. MuleSoft Certified. Python, FastAPI, MuleSoft, AWS, Salesforce. Founder of Kinlyze.">
+  <meta property="og:title" content="Muhammad Talha Khalid - Senior Integration Consultant">
+  <meta property="og:description" content="Senior Integration Consultant. MuleSoft Certified. API-led integrations across Salesforce, Oracle, SAP, Stripe, and Azure. Founder of Kinlyze.">
   <meta property="og:url" content="https://talhakhalidmtk.me/">
   <meta property="og:image" content="https://talhakhalidmtk.me/assets/images/my-avatar.png">
   <meta property="profile:first_name" content="Muhammad Talha">
@@ -28,8 +28,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Muhammad Talha Khalid - Integration & Backend Engineer">
-  <meta name="twitter:description" content="Integration & Backend Engineer. MuleSoft Certified. Python, FastAPI, MuleSoft, AWS, Salesforce. Founder of Kinlyze.">
+  <meta name="twitter:title" content="Muhammad Talha Khalid - Senior Integration Consultant">
+  <meta name="twitter:description" content="Senior Integration Consultant. MuleSoft Certified. API-led integrations across Salesforce, Oracle, SAP, Stripe, and Azure. Founder of Kinlyze.">
   <meta name="twitter:image" content="https://talhakhalidmtk.me/assets/images/my-avatar.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,7 @@
     "name": "Muhammad Talha Khalid",
     "url": "https://talhakhalidmtk.me/",
     "image": "https://talhakhalidmtk.me/assets/images/my-avatar.png",
-    "jobTitle": "Integration & Backend Engineer",
+    "jobTitle": "Senior Integration Consultant",
     "worksFor": {
       "@type": "Organization",
       "name": "Systems Limited"
@@ -62,7 +62,7 @@
       "https://www.linkedin.com/in/talha-khalid-mtk/",
       "https://github.com/talhakhalidmtk"
     ],
-    "knowsAbout": ["MuleSoft", "Anypoint Platform", "Python", "FastAPI", "Salesforce", "Oracle", "AWS", "Integration Engineering", "Backend Development"]
+    "knowsAbout": ["MuleSoft", "Anypoint Platform", "DataWeave", "API-led Connectivity", "Event-Driven Architecture", "Salesforce", "Oracle", "SAP", "Stripe", "Microsoft Azure", "AWS", "Python", "FastAPI", "Django"]
   }
   </script>
 
@@ -115,6 +115,7 @@
     }
 
     .nav-logo {
+      display: inline-flex; align-items: center; gap: 0.6rem;
       font-family: var(--mono);
       font-size: 0.85rem;
       color: var(--text);
@@ -507,7 +508,7 @@
       border: 1px solid var(--border2);
       border-radius: 6px;
       padding: 2rem 2.2rem;
-      margin-bottom: 2.5rem;
+      margin-bottom: 1.25rem;
       text-decoration: none;
       transition: border-color 0.2s, background 0.2s;
       position: relative;
@@ -544,21 +545,29 @@
       margin-bottom: 0.9rem;
     }
     .product-url {
+      display: flex; flex-wrap: wrap; column-gap: 0.8rem;
       font-family: var(--mono);
       font-size: 0.72rem;
       color: var(--accent);
       letter-spacing: 0.04em;
     }
+    .product-url a { color: inherit; text-decoration: none; }
+    .product-url a + a { position: relative; z-index: 1; }
+    /* Makes the whole card clickable while leaving a second link usable */
+    .product-main::after { content: ''; position: absolute; inset: 0; }
     .product-arrow {
       font-family: var(--mono);
       font-size: 1.5rem;
       color: var(--dim);
       transition: color 0.2s, transform 0.2s;
     }
+    .product-card + .projects-grid { margin-top: 2.5rem; }
     .product-card:hover .product-arrow { color: var(--accent); transform: translateX(4px); }
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border2);
       border: 1px solid var(--border2);
       border-radius: 6px;
       overflow: hidden;
@@ -567,16 +576,9 @@
     .proj-card {
       background: var(--surface);
       padding: 1.8rem;
-      border-right: 1px solid var(--border2);
-      border-bottom: 1px solid var(--border2);
       transition: background 0.2s;
     }
     .proj-card:hover { background: #1a1a26; }
-    .proj-card:nth-child(3n)        { border-right: none; }
-    .proj-card:nth-last-child(-n+3) { border-bottom: none; }
-    /* For 8 cards (3+3+2), last row has 2 cards - remove bottom border */
-    .proj-card:nth-child(7),
-    .proj-card:nth-child(8)         { border-bottom: none; }
 
     .proj-num {
       font-family: var(--mono);
@@ -602,6 +604,17 @@
     }
 
     .proj-stack { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+
+    .proj-link {
+      display: inline-block;
+      margin-top: 0.8rem;
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      overflow-wrap: anywhere;
+    }
 
     .certs-list { display: flex; flex-direction: column; }
 
@@ -742,10 +755,6 @@
       .exp-item { grid-template-columns: 1fr; gap: 0.4rem; }
       .exp-date { display: inline; margin-right: 0.5rem; }
       .projects-grid { grid-template-columns: 1fr 1fr; }
-      .proj-card:nth-child(3n)       { border-right: 1px solid var(--border); }
-      .proj-card:nth-child(2n)       { border-right: none; }
-      .proj-card:nth-last-child(-n+2) { border-bottom: none; }
-      .proj-card:nth-last-child(-n+3) { border-bottom: 1px solid var(--border); }
       .contact-inner { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
       footer { padding: 1.5rem; flex-direction: column; gap: 0.4rem; text-align: center; }
       .back-to-top { right: 1.25rem; bottom: 1.25rem; width: 38px; height: 38px; }
@@ -753,12 +762,13 @@
 
     @media (max-width: 520px) {
       .projects-grid { grid-template-columns: 1fr; }
-      .proj-card { border-right: none !important; }
-      .proj-card:nth-last-child(-n+1) { border-bottom: none; }
-      .proj-card:nth-last-child(-n+2) { border-bottom: 1px solid var(--border); }
       .skills-grid { grid-template-columns: 1fr; }
       .cert-item { flex-direction: column; align-items: flex-start; gap: 0.25rem; }
       .cert-issuer { white-space: normal; }
+    }
+
+    @media (max-width: 360px) {
+      .nav-logo span { display: none; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -775,7 +785,7 @@
 <canvas id="bg-canvas" aria-hidden="true"></canvas>
 
 <nav>
-  <a class="nav-logo" href="#hero">talhakhalidmtk<em>.me</em></a>
+  <a class="nav-logo" href="#hero" aria-label="talhakhalidmtk.me"><img src="assets/images/logo.svg" alt="" width="28" height="28"><span>talhakhalidmtk<em>.me</em></span></a>
   <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
     <span></span><span></span><span></span>
   </button>
@@ -793,15 +803,15 @@
 
   <!-- HERO -->
   <section id="hero">
-    <div class="hero-tag">Integration &amp; Backend Engineer · MuleSoft Certified</div>
+    <div class="hero-tag">Senior Integration Consultant · MuleSoft Certified</div>
     <h1>
       Muhammad<br>Talha Khalid
       <span class="role">// connecting systems that matter</span>
     </h1>
     <p class="hero-bio">
-      I build the integration layer between enterprise platforms -
-      <strong>MuleSoft, Salesforce, Oracle, Stripe, Python</strong> - so data flows
-      reliably at scale. Currently Consultant Integration at
+      I build event-driven, API-led integrations across
+      <strong>MuleSoft, Salesforce, Oracle, SAP, Stripe, and Azure</strong> - so data flows
+      reliably at scale. Currently Senior Consultant - Integration at
       <strong>Systems Limited, Lahore</strong>.
     </p>
     <div class="hero-actions">
@@ -810,11 +820,11 @@
     </div>
     <div class="hero-pills">
       <span class="pill">MuleSoft · Anypoint</span>
-      <span class="pill">Python · FastAPI</span>
-      <span class="pill">Salesforce · Oracle</span>
-      <span class="pill">AWS Lambda · SQS</span>
-      <span class="pill">Celery · Redis</span>
-      <span class="pill">PostgreSQL · MySQL</span>
+      <span class="pill">DataWeave · CloudHub 2.0</span>
+      <span class="pill">Salesforce · Oracle · SAP</span>
+      <span class="pill">Anypoint MQ · Webhooks</span>
+      <span class="pill">Python · FastAPI · Django</span>
+      <span class="pill">AWS · Azure</span>
     </div>
   </section>
 
@@ -824,9 +834,9 @@
       <div class="label">About</div>
       <div class="about-grid reveal">
         <div class="about-body">
-          <h2>Integration engineer.<br><span>Full-stack depth.</span></h2>
+          <h2>Integration consultant.<br><span>Full-stack depth.</span></h2>
           <p>
-            I specialise in <strong>enterprise API integration</strong> - designing event-driven architectures that connect SaaS platforms, cloud databases, and custom backend services without friction.
+            I have <strong>4+ years in software engineering, including 3.5 years in MuleSoft integration</strong>. I design event-driven, API-led architectures that connect Salesforce, Oracle, SAP, Stripe, and Azure for real estate, retail, education, and energy clients - including scaling Oracle transactions to <strong>50,000 concurrent requests across 13 schools</strong>.
           </p>
           <p>
             My work spans two disciplines: <strong>MuleSoft / Anypoint Platform</strong> for enterprise integration, and <strong>Python (FastAPI, Django)</strong> for backend services and automation pipelines. Both serve the same goal - systems that don't break.
@@ -838,7 +848,7 @@
         <div class="about-cards">
           <div class="about-card">
             <div class="about-card-title">Current role</div>
-            <p>Consultant Integration · Systems Limited</p>
+            <p>Senior Consultant - Integration · Systems Limited</p>
           </div>
           <div class="about-card">
             <div class="about-card-title">Location</div>
@@ -846,11 +856,11 @@
           </div>
           <div class="about-card">
             <div class="about-card-title">Certification</div>
-            <p>MuleSoft Certified Developer - Level 01</p>
+            <p>MuleSoft Certified Developer - Level 1</p>
           </div>
           <div class="about-card">
             <div class="about-card-title">Education</div>
-            <p>BSc Software Engineering · NUST · 3.50 GPA</p>
+            <p>BE Software Engineering · NUST · CGPA 3.50/4.00</p>
           </div>
         </div>
       </div>
@@ -868,46 +878,53 @@
           <li class="hi">MuleSoft · Anypoint Platform</li>
           <li class="hi">DataWeave</li>
           <li class="hi">CloudHub 1.0 &amp; 2.0</li>
+          <li>API Manager · Custom Policies</li>
           <li>API-led Connectivity</li>
-          <li>Platform Events · VM Queues</li>
-          <li>Pub/Sub · Object Stores</li>
-          <li>Bulk API v1 &amp; v2</li>
-        </ul>
-      </div>
-      <div class="skill-col">
-        <h4>Backend</h4>
-        <ul class="skill-list">
-          <li class="hi">Python</li>
-          <li class="hi">FastAPI · Django · Flask</li>
-          <li>Celery · Redis · RabbitMQ</li>
-          <li>Selenium · Scrapy</li>
-          <li>Pandas · NumPy</li>
-          <li>REST · SOAP</li>
-          <li>Git</li>
-        </ul>
-      </div>
-      <div class="skill-col">
-        <h4>Cloud &amp; Data</h4>
-        <ul class="skill-list">
-          <li class="hi">AWS Lambda · SQS</li>
-          <li>AWS EC2 · S3 · RDS</li>
-          <li>PostgreSQL · MySQL</li>
-          <li>DynamoDB</li>
+          <li>Canonical Data Models</li>
+          <li>Event-Driven Architecture</li>
+          <li>Platform Events · Pub/Sub</li>
+          <li>Anypoint MQ · VM Queues</li>
+          <li>Webhooks (HMAC)</li>
+          <li>Object Stores · Schedulers</li>
           <li>ETL Pipelines</li>
-          <li>JSON · XML</li>
-          <li>Datadog · Loguru</li>
         </ul>
       </div>
       <div class="skill-col">
         <h4>Platforms</h4>
         <ul class="skill-list">
           <li class="hi">Salesforce</li>
-          <li class="hi">Oracle</li>
-          <li>Stripe · PayPal</li>
-          <li>Microsoft 365</li>
+          <li>Sales · Service Cloud</li>
+          <li>Marketing · Commerce Cloud</li>
+          <li>Bulk API v1 &amp; v2</li>
+          <li>Composite APIs</li>
+          <li class="hi">Oracle · Oracle OIC</li>
+          <li class="hi">SAP</li>
+          <li>Stripe</li>
           <li>OMS Cloud</li>
-          <li>iSAMS · PowerSchool</li>
-          <li>SQLAlchemy</li>
+          <li>Qualtrics</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h4>Backend &amp; Cloud</h4>
+        <ul class="skill-list">
+          <li class="hi">Python</li>
+          <li class="hi">FastAPI · Django · DRF</li>
+          <li>Celery</li>
+          <li>Selenium · Scrapy</li>
+          <li>REST · SOAP</li>
+          <li class="hi">AWS Lambda · SQS · EC2</li>
+          <li>Azure Key Vault</li>
+          <li>Azure Blob Storage</li>
+          <li>Relational Databases · SQL</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h4>DevOps &amp; Observability</h4>
+        <ul class="skill-list">
+          <li class="hi">Git · CI/CD</li>
+          <li>Datadog</li>
+          <li>Splunk</li>
+          <li>Postman</li>
         </ul>
       </div>
     </div>
@@ -920,24 +937,47 @@
       <h2>Where I've worked</h2>
       <div class="exp-list reveal">
 
-        <!-- Consultant -->
+        <!-- Senior Consultant -->
         <div class="exp-item">
           <div class="exp-meta">
-            <div class="exp-date">Jul 2025<br>Present</div>
+            <div class="exp-date">Jan 2027<br>Present</div>
             <span class="exp-badge badge-now">Now</span>
           </div>
           <div>
-            <div class="exp-title">Consultant Integration</div>
+            <div class="exp-title">Senior Consultant - Integration</div>
             <div class="exp-company">Systems Limited · Lahore</div>
             <ul class="exp-points">
-              <li>Integrated <strong>Darna Loyalty Program</strong> with Salesforce and Oracle, enabling real-time points sync and personalised customer journeys.</li>
-              <li>Connected <strong>Salesforce Marketing Cloud</strong> with transactional systems to trigger automated campaigns based on user behaviour.</li>
-              <li>Delivered mall WiFi onboarding integration, capturing consent and syncing data for targeted marketing.</li>
-              <li>Built scalable, event-driven integrations using <strong>MuleSoft, Platform Events, and VM Queues</strong> across Salesforce, Stripe, Oracle, and cloud databases.</li>
+              <li>Deliver solution design for <strong>API-led integrations</strong> across Salesforce, Oracle, SAP, and Azure.</li>
+              <li>Standardise API security with <strong>custom MuleSoft policies and Azure Key Vault</strong> secrets across all environments.</li>
+              <li>Develop a reusable <strong>Salesforce Utility Plugin</strong> and use Composite APIs to cut delivery time, duplication, and latency.</li>
+              <li>Integrate the <strong>Dari real estate platform</strong>, automating property and transaction data sync across enterprise systems.</li>
+              <li>Implemented a common email alerting service using <strong>Anypoint MQ</strong>.</li>
             </ul>
             <div class="exp-stack">
               <span class="tag">MuleSoft</span><span class="tag">Salesforce</span><span class="tag">Oracle</span>
-              <span class="tag">Stripe</span><span class="tag">Platform Events</span><span class="tag">VM Queues</span>
+              <span class="tag">SAP</span><span class="tag">Azure Key Vault</span><span class="tag">Anypoint MQ</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Consultant -->
+        <div class="exp-item">
+          <div class="exp-meta">
+            <div class="exp-date">Jul 2025<br>Dec 2026</div>
+          </div>
+          <div>
+            <div class="exp-title">Consultant - Integration</div>
+            <div class="exp-company">Systems Limited · Lahore</div>
+            <ul class="exp-points">
+              <li>Architected real-time integrations for the <strong>Darna Loyalty Program</strong>, mall WiFi onboarding, and <strong>Salesforce Marketing Cloud</strong> to drive instant points sync and automated campaigns.</li>
+              <li>Orchestrated multi-system workflows across Salesforce, Stripe, Oracle, SAP, and cloud databases, using <strong>VM Queues</strong> to decouple processing and automate receipt and invoice generation.</li>
+              <li>Secured CloudHub 2.0 webhook APIs with <strong>HMAC signature validation</strong>, enforced via API Manager policies.</li>
+              <li>Built cross-platform integrations linking Salesforce with <strong>Qualtrics, Azure Blob Storage</strong>, school systems (iSAMS, PowerSchool), and the Etisalat SMS Gateway.</li>
+            </ul>
+            <div class="exp-stack">
+              <span class="tag">MuleSoft</span><span class="tag">Salesforce</span><span class="tag">Oracle</span>
+              <span class="tag">SAP</span><span class="tag">Stripe</span><span class="tag">CloudHub 2.0</span>
+              <span class="tag">API Manager</span><span class="tag">Azure Blob Storage</span><span class="tag">Qualtrics</span>
             </div>
           </div>
         </div>
@@ -949,17 +989,16 @@
             <span class="exp-badge badge-cert">MuleSoft</span>
           </div>
           <div>
-            <div class="exp-title">Junior Consultant Integration</div>
+            <div class="exp-title">Junior Consultant - Integration</div>
             <div class="exp-company">Systems Limited · Lahore</div>
             <ul class="exp-points">
-              <li>Integrated <strong>Stripe with Salesforce &amp; Oracle</strong>, ensuring 99.9% payment accuracy for $2M+ in annual transactions.</li>
-              <li>Optimised notification and service request workflows between Oracle and Salesforce for improved operational efficiency.</li>
-              <li>Led integrations across <strong>Salesforce Service/Sales Cloud</strong>, Microsoft 365, and databases (MySQL, PostgreSQL, DynamoDB).</li>
-              <li>Utilised Salesforce connectors - <strong>Platform Events, Topic Listeners, VM Queues</strong> - for real-time updates and event-driven automation.</li>
+              <li>Engineered webhook-driven payment integrations connecting <strong>Stripe with Salesforce and Oracle</strong> for real-time ledger synchronisation and automated service request workflows.</li>
+              <li>Implemented <strong>Topic Listeners and Salesforce Platform Events</strong> for low-latency, event-driven synchronisation across Sales Cloud, Service Cloud, and enterprise databases.</li>
+              <li>Integrated courier systems with a major retail storefront to automate <strong>order fulfilment and real-time tracking</strong>.</li>
             </ul>
             <div class="exp-stack">
               <span class="tag">MuleSoft</span><span class="tag">Salesforce</span><span class="tag">Stripe</span>
-              <span class="tag">Oracle</span><span class="tag">Microsoft 365</span><span class="tag">DataWeave</span>
+              <span class="tag">Oracle</span><span class="tag">Platform Events</span><span class="tag">Webhooks</span>
             </div>
           </div>
         </div>
@@ -970,13 +1009,12 @@
             <div class="exp-date">Jul 2023<br>Jun 2024</div>
           </div>
           <div>
-            <div class="exp-title">Associate Consultant Integration</div>
+            <div class="exp-title">Associate Consultant - Integration</div>
             <div class="exp-company">Systems Limited · Lahore</div>
             <ul class="exp-points">
-              <li>Integrated <strong>Salesforce Service/Sales Cloud</strong> with databases using MuleSoft, ensuring seamless cross-platform data flow.</li>
-              <li>Implemented <strong>Salesforce Bulk API v1 &amp; v2</strong> for high-volume data transactions.</li>
-              <li>Developed event-driven integrations using <strong>Platform Events, VM Queues</strong>, deployed on CloudHub 1.0 &amp; 2.0.</li>
-              <li>Optimised <strong>DataWeave</strong> transformations and automated scheduled tasks for enhanced system performance.</li>
+              <li>Used <strong>Salesforce Bulk API v1 &amp; v2</strong> in MuleSoft for high-volume data transactions and legacy database migrations.</li>
+              <li>Designed modular <strong>DataWeave</strong> transformations on canonical data models.</li>
+              <li>Built event-driven flows using <strong>Platform Events and VM Queues</strong> across CloudHub 1.0 &amp; 2.0.</li>
             </ul>
             <div class="exp-stack">
               <span class="tag">MuleSoft</span><span class="tag">DataWeave</span><span class="tag">Salesforce</span>
@@ -985,23 +1023,22 @@
           </div>
         </div>
 
-        <!-- CodeFulcrum -->
+        <!-- Code Fulcrum -->
         <div class="exp-item">
           <div class="exp-meta">
             <div class="exp-date">Jan 2023<br>Jun 2023</div>
           </div>
           <div>
             <div class="exp-title">Associate Software Engineer</div>
-            <div class="exp-company">CodeFulcrum · Lahore · Remote</div>
+            <div class="exp-company">Code Fulcrum · Lahore · Contract</div>
             <ul class="exp-points">
-              <li>Built backend APIs with <strong>Django REST Framework</strong> and integrated RESTful APIs for data processing.</li>
-              <li>Developed web scraping &amp; automation pipelines using <strong>Selenium &amp; Scrapy</strong>.</li>
-              <li>Implemented email automation with <strong>Django SMTP, Celery</strong>, and Tweepy for Twitter API integrations.</li>
-              <li>Deployed and scaled applications on <strong>AWS EC2, SQS, and Lambda</strong>.</li>
+              <li>Built <strong>Django REST Framework</strong> APIs and <strong>Selenium/Scrapy</strong> web scraping pipelines for automated data processing.</li>
+              <li>Implemented automated email and social media workflows with <strong>Django SMTP, Celery, and Tweepy</strong>.</li>
+              <li>Deployed cloud-native services on <strong>AWS EC2, SQS, and Lambda</strong>.</li>
             </ul>
             <div class="exp-stack">
               <span class="tag">Django DRF</span><span class="tag">Selenium</span><span class="tag">Scrapy</span>
-              <span class="tag">Celery</span><span class="tag">AWS EC2</span><span class="tag">Tweepy</span>
+              <span class="tag">Celery</span><span class="tag">AWS</span><span class="tag">Tweepy</span>
             </div>
           </div>
         </div>
@@ -1009,28 +1046,26 @@
         <!-- Hamsan -->
         <div class="exp-item">
           <div class="exp-meta">
-            <div class="exp-date">Jul 2022<br>Dec 2022</div>
+            <div class="exp-date">Jun 2022<br>May 2023</div>
           </div>
           <div>
             <div class="exp-title">Back End Developer</div>
-            <div class="exp-company">HamsanTech · Islamabad · On-site</div>
+            <div class="exp-company">HamsanTech · Islamabad</div>
             <ul class="exp-points">
-              <li>Developed personalised learning &amp; recommendation systems for an <strong>EdTech platform</strong>.</li>
-              <li>Created dynamic user profiling &amp; real-time background task handling with <strong>Celery &amp; Django Signals</strong>.</li>
-              <li>Deployed <strong>Django</strong> applications on AWS EC2, ensuring scalability and performance.</li>
+              <li>Developed personalised learning and recommendation engines for an <strong>EdTech platform</strong>.</li>
+              <li>Engineered asynchronous background task processing using <strong>Celery and Django Signals</strong> for real-time user profiling.</li>
             </ul>
             <div class="exp-stack">
-              <span class="tag">Django</span><span class="tag">Celery</span><span class="tag">AWS EC2</span>
-              <span class="tag">PostgreSQL</span><span class="tag">Django Signals</span>
+              <span class="tag">Django</span><span class="tag">Celery</span><span class="tag">Django Signals</span>
             </div>
           </div>
         </div>
 
-        <!-- SPS Internship -->
+        <!-- SPS -->
         <div class="exp-item">
           <div class="exp-meta">
             <div class="exp-date">Jul 2022<br>Aug 2022</div>
-            <span class="exp-badge badge-cert">Internship</span>
+            <span class="exp-badge badge-cert">Contract</span>
           </div>
           <div>
             <div class="exp-title">Jasper Developer</div>
@@ -1067,48 +1102,110 @@
       <div class="product-arrow">→</div>
     </a>
 
+    <!-- MULESCOPE FEATURED OPEN-SOURCE TOOL -->
+    <div class="product-card reveal">
+      <div>
+        <div class="product-label">Own Product · Open Source</div>
+        <h3>MuleScope</h3>
+        <p>Open-source MuleSoft log analyzer. Parses raw Mule runtime logs to detect every HTTP Listener and Requester call, reconstructs the request and response payloads, and opens them in a Postman-style workspace with one-click Postman v2.1 export - turning production logs into API tests.</p>
+        <div class="product-url">
+          <a class="product-main" href="https://mulescope.talhakhalidmtk.me/" target="_blank" rel="noopener">mulescope.talhakhalidmtk.me ↗</a>
+          <a href="https://github.com/talhakhalidmtk/mulescope" target="_blank" rel="noopener" aria-label="MuleScope on GitHub">github ↗</a>
+        </div>
+      </div>
+      <div class="product-arrow" aria-hidden="true">→</div>
+    </div>
+
     <div class="projects-grid reveal">
 
       <div class="proj-card">
         <div class="proj-num">01</div>
         <span class="proj-badge badge-client">Client Project</span>
         <h3>Aldar</h3>
-        <p>Deployed MuleSoft APIs on CloudHub 1.0 &amp; 2.0 integrating Stripe, Oracle, Salesforce, and the Darna Loyalty Program. Connected iSAMS and PowerSchool SIS platforms across 13 schools with bi-directional real-time data sync.</p>
+        <p>Led the end-to-end integration architecture connecting Salesforce, Oracle, SAP, Stripe, and Azure to support retail, loyalty, education, and real estate operations. Scaled Oracle transactions to 50,000 concurrent requests across 13 schools using Salesforce Composite APIs, VM Queues, and automated error handling.</p>
         <div class="proj-stack">
-          <span class="tag">MuleSoft</span><span class="tag">DataWeave</span>
-          <span class="tag">CloudHub 2.0</span><span class="tag">Salesforce</span>
-          <span class="tag">Oracle</span><span class="tag">Stripe</span>
+          <span class="tag">MuleSoft</span><span class="tag">Salesforce</span>
+          <span class="tag">SAP</span><span class="tag">Oracle OIC</span>
+          <span class="tag">Azure</span><span class="tag">Stripe</span>
         </div>
-        <a href="https://www.aldar.com/en/explore-aldar/live-aldar" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">aldar.com ↗</a>
+        <a href="https://www.aldar.com/en/explore-aldar/live-aldar" target="_blank" rel="noopener" class="proj-link">aldar.com ↗</a>
       </div>
 
       <div class="proj-card">
         <div class="proj-num">02</div>
         <span class="proj-badge badge-client">Client Project</span>
-        <h3>Sapphire</h3>
-        <p>Implemented API-led architecture with System, Process, and Experience APIs for customer, coupon, gift card, and logistics management. Integrated Salesforce, OMS Cloud, and Microsoft Dynamics 365.</p>
+        <h3>Sapphire Retail</h3>
+        <p>Implemented a three-tier API-led architecture (System, Process, and Experience APIs) for a leading retailer. Integrated couriers, Commerce Cloud, Sales Cloud, and OMS Cloud with automated batch order processing.</p>
         <div class="proj-stack">
-          <span class="tag">MuleSoft</span><span class="tag">DataWeave</span>
-          <span class="tag">CloudHub 1.0</span><span class="tag">Salesforce</span><span class="tag">D365</span>
+          <span class="tag">MuleSoft</span><span class="tag">Commerce Cloud</span>
+          <span class="tag">Sales Cloud</span><span class="tag">OMS Cloud</span>
         </div>
-        <a href="https://pk.sapphireonline.pk/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">sapphireonline.pk ↗</a>
+        <a href="https://pk.sapphireonline.pk/" target="_blank" rel="noopener" class="proj-link">sapphireonline.pk ↗</a>
       </div>
 
       <div class="proj-card">
         <div class="proj-num">03</div>
         <span class="proj-badge badge-client">Client Project</span>
         <h3>BoilerJuice</h3>
-        <p>Integrated Salesforce Bulk API v1 &amp; v2 for legacy database migration. Integrated MySQL and PostgreSQL with object stores and schedulers. Deployed flows on CloudHub 2.0 with custom logging and retry mechanisms.</p>
+        <p>Delivered a Salesforce Bulk API data migration for a UK energy client. Integrated MySQL and PostgreSQL with object stores and schedulers, and deployed flows on CloudHub 2.0 with custom logging and retry mechanisms.</p>
         <div class="proj-stack">
-          <span class="tag">MuleSoft</span><span class="tag">DataWeave</span>
-          <span class="tag">CloudHub 2.0</span><span class="tag">Salesforce</span>
-          <span class="tag">PostgreSQL</span><span class="tag">MySQL</span>
+          <span class="tag">MuleSoft</span><span class="tag">Salesforce Bulk API</span>
+          <span class="tag">CloudHub 2.0</span><span class="tag">PostgreSQL</span>
+          <span class="tag">MySQL</span>
         </div>
-        <a href="https://www.boilerjuice.com/uk" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">boilerjuice.com ↗</a>
+        <a href="https://www.boilerjuice.com/" target="_blank" rel="noopener" class="proj-link">boilerjuice.com ↗</a>
       </div>
 
       <div class="proj-card">
         <div class="proj-num">04</div>
+        <span class="proj-badge badge-product">Own Product</span>
+        <h3>Hisaab</h3>
+        <p>Private money ledger that keeps assets, loans, and expenses in one place. Splits each salary across accounts in one step, gathers card spending into a single monthly bill, and shows what is free to spend after dues. Currently invite only.</p>
+        <div class="proj-stack">
+          <span class="tag">Next.js</span><span class="tag">TypeScript</span>
+          <span class="tag">Supabase</span><span class="tag">PostgreSQL</span>
+        </div>
+        <a href="https://hisaab.talhakhalidmtk.me/" target="_blank" rel="noopener" class="proj-link">hisaab.talhakhalidmtk.me ↗</a>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-num">05</div>
+        <span class="proj-badge badge-product">Own Product</span>
+        <h3>PSX Signal Scanner</h3>
+        <p>Rule-based signal scanner for the Pakistan Stock Exchange. A Python engine processes daily prices and corporate actions, then scores stocks on trend, momentum, and support/resistance. A live dashboard shows the buy and sell levels. For research and education only, not investment advice.</p>
+        <div class="proj-stack">
+          <span class="tag">Python</span><span class="tag">Pandas</span>
+          <span class="tag">Next.js</span><span class="tag">PostgreSQL</span>
+        </div>
+        <a href="https://psx.talhakhalidmtk.me/" target="_blank" rel="noopener" class="proj-link">psx.talhakhalidmtk.me ↗</a>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-num">06</div>
+        <span class="proj-badge badge-client">Community Project</span>
+        <h3>Mughal Complex</h3>
+        <p>Bilingual English and Urdu website for Tanzeem e Mughalia Pakistan, a community welfare organisation. Handles membership registration, a member directory, events, and a portal connecting donors with verified people in need, all managed from an admin panel.</p>
+        <div class="proj-stack">
+          <span class="tag">Next.js</span><span class="tag">TypeScript</span>
+          <span class="tag">Supabase</span><span class="tag">PostgreSQL</span>
+        </div>
+        <a href="https://mughalcomplexgrw.com/" target="_blank" rel="noopener" class="proj-link">mughalcomplexgrw.com ↗</a>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-num">07</div>
+        <span class="proj-badge badge-client">Community Project</span>
+        <h3>Mughal Rozgar</h3>
+        <p>Employment portal for Tanzeem e Mughalia Pakistan, covering jobs, internships, and scholarships. Job seekers build a profile, upload a CV, and track applications. Employers post openings and review applicants after admin approval.</p>
+        <div class="proj-stack">
+          <span class="tag">Next.js</span><span class="tag">TypeScript</span>
+          <span class="tag">Supabase</span><span class="tag">PostgreSQL</span>
+        </div>
+        <a href="https://rozgar.mughalcomplexgrw.com/" target="_blank" rel="noopener" class="proj-link">rozgar.mughalcomplexgrw.com ↗</a>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-num">08</div>
         <span class="proj-badge badge-client">Client Project</span>
         <h3>Lumina Forms</h3>
         <p>Integrated Paddle &amp; Polar payment platforms with subscription-based models. Built separate Admin and User dashboards giving admins full subscription visibility and control - including enable/disable per subscription.</p>
@@ -1116,11 +1213,11 @@
           <span class="tag">FastAPI</span><span class="tag">Paddle</span>
           <span class="tag">Polar</span><span class="tag">Subscriptions</span>
         </div>
-        <a href="https://luminaforms.com/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">luminaforms.com ↗</a>
+        <a href="https://luminaforms.com/" target="_blank" rel="noopener" class="proj-link">luminaforms.com ↗</a>
       </div>
 
       <div class="proj-card">
-        <div class="proj-num">05</div>
+        <div class="proj-num">09</div>
         <span class="proj-badge badge-client">Client Project</span>
         <h3>Moara</h3>
         <p>AI-powered academic research platform connecting scholarly databases with intelligent automation. Built backend with FastAPI, integrated AI-driven document processing, and engineered AWS S3 data pipelines for large-scale literature ingestion.</p>
@@ -1128,11 +1225,11 @@
           <span class="tag">FastAPI</span><span class="tag">AWS S3</span>
           <span class="tag">Gen-AI</span><span class="tag">Python</span>
         </div>
-        <a href="https://www.moara.io/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">moara.io ↗</a>
+        <a href="https://www.moara.io/" target="_blank" rel="noopener" class="proj-link">moara.io ↗</a>
       </div>
 
       <div class="proj-card">
-        <div class="proj-num">06</div>
+        <div class="proj-num">10</div>
         <span class="proj-badge badge-client">Client Project</span>
         <h3>Datatera</h3>
         <p>High-performance web scraping API using FastAPI with async processing for concurrent tasks. Extracts and transforms data from any website into unified schemas. Achieved 80% faster response times than Flask-based alternatives. Deployed on AWS EC2 with JWT authentication.</p>
@@ -1140,11 +1237,11 @@
           <span class="tag">FastAPI</span><span class="tag">Selenium</span>
           <span class="tag">AWS EC2</span><span class="tag">JWT</span><span class="tag">Swagger</span>
         </div>
-        <a href="https://datatera.ai/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">datatera.ai ↗</a>
+        <a href="https://datatera.ai/" target="_blank" rel="noopener" class="proj-link">datatera.ai ↗</a>
       </div>
 
       <div class="proj-card">
-        <div class="proj-num">07</div>
+        <div class="proj-num">11</div>
         <span class="proj-badge badge-product">Own Product</span>
         <h3>Grepbing EdTech</h3>
         <p>AI-powered e-learning platform with personalised course recommendations, real-time feedback, and collaborative learning. Funded by the Pakistan Engineering Council (PEC). Deployed on AWS with adaptive assessments and dynamic profiling.</p>
@@ -1155,7 +1252,7 @@
       </div>
 
       <div class="proj-card">
-        <div class="proj-num">08</div>
+        <div class="proj-num">12</div>
         <span class="proj-badge badge-product">Own Product</span>
         <h3>Coursera Scraper</h3>
         <p>Scraped and structured 400,000+ courses - title, instructor, ratings, categories. Built a fully automated data refresh pipeline and personalised recommendation engine. Reduced manual extraction from weeks to minutes. Published as a PyPI module.</p>
@@ -1163,20 +1260,7 @@
           <span class="tag">Python</span><span class="tag">Selenium</span>
           <span class="tag">BeautifulSoup</span><span class="tag">PyPI</span>
         </div>
-        <a href="https://pypi.org/project/coursera-scraper/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">pypi.org ↗</a>
-      </div>
-
-      <div class="proj-card">
-        <div class="proj-num">09</div>
-        <span class="proj-badge badge-product">Own Product</span>
-        <h3>MuleScope</h3>
-        <p>Open-source Mule runtime log analyzer. Drop in a log file and MuleScope finds every LISTENER and REQUESTER call, rebuilds the request and response, and gives you a Postman-style workspace - plus a real Postman v2.1 collection export.</p>
-        <div class="proj-stack">
-          <span class="tag">MuleSoft</span><span class="tag">Log Analysis</span>
-          <span class="tag">Postman</span><span class="tag">Open Source</span>
-        </div>
-        <a href="https://mulescope.vercel.app/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">mulescope.vercel.app ↗</a>
-        <a href="https://github.com/talhakhalidmtk/mulescope" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.4rem;margin-left:0.8rem;font-family:var(--mono);font-size:0.65rem;color:var(--accent);text-decoration:none;letter-spacing:0.05em;">github ↗</a>
+        <a href="https://pypi.org/project/coursera-scraper/" target="_blank" rel="noopener" class="proj-link">pypi.org ↗</a>
       </div>
 
     </div>
@@ -1218,14 +1302,14 @@
         <div class="cert-item">
           <div class="cert-left">
             <div class="cert-dot hi"></div>
-            <div class="cert-name">MuleSoft Certified Developer - Level 01</div>
+            <div class="cert-name">MuleSoft Certified Developer - Level 1</div>
           </div>
           <div class="cert-issuer">Salesforce / MuleSoft</div>
         </div>
         <div class="cert-item">
           <div class="cert-left">
             <div class="cert-dot hi"></div>
-            <div class="cert-name">BSc Software Engineering · CGPA 3.50/4.00</div>
+            <div class="cert-name">Bachelor of Engineering in Software Engineering · CGPA 3.50/4.00</div>
           </div>
           <div class="cert-issuer">NUST · 2019–2023</div>
         </div>
