@@ -507,6 +507,11 @@ main {
 
 .about-text p { margin-bottom: 15px; }
 
+@media (max-width: 579px) {
+  .about-text h1 { font-size: 22px; line-height: 1.35; margin-bottom: 6px; }
+  .navbar-link { font-size: 14px; padding: 16px 10px; }
+}
+
 
 
 /**
