@@ -70,12 +70,12 @@
   <script>document.documentElement.classList.add('js')</script>
   <style>
     :root {
-      --ink: #111827;
-      --grey: #4b5563;
+      --ink: #171717;
+      --grey: #404040;
       --line: #dde1e7;
       --soft: #f3f4f6;
-      --blue: #1d4ed8;
-      --blue-dark: #1e3a8a;
+      --link: #1d4ed8;
+      --link-hover: #1e3a8a;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -88,11 +88,11 @@
     img, svg { display: block; }
 
     /* LINKS AND BUTTONS */
-    a { display: inline-flex; align-items: center; min-height: 44px; color: var(--blue); font-weight: 500; text-underline-offset: 5px; }
-    a:hover { color: var(--blue-dark); }
-    a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    a { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 500; text-underline-offset: 5px; }
+    a:hover { color: var(--link-hover); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
     .btn { justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: var(--ink); color: #fff; text-decoration: none; }
-    .btn:hover { background: #1f2937; color: #fff; }
+    .btn:hover { background: var(--grey); color: #fff; }
     .links { display: flex; flex-wrap: wrap; gap: 0 24px; }
     .skip-link { position: absolute; left: 16px; top: -80px; z-index: 6; padding: 0 18px; border-radius: 8px; background: var(--ink); color: #fff; }
     .skip-link:focus { top: 8px; color: #fff; }
@@ -109,7 +109,8 @@
     header { position: relative; border-bottom: 1px solid var(--line); }
     .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 1200px; margin: 0 auto; padding: 12px clamp(20px, 5vw, 72px); }
     .bar a:not(.btn) { color: var(--ink); text-decoration: none; }
-    .bar a:not(.btn):hover { color: var(--blue); }
+    .bar a:not(.btn):hover { color: var(--link); }
+    .logo path { fill: var(--ink); }
     .bar .logo { gap: 14px; font-size: 18px; font-weight: 600; }
     .menu { display: flex; gap: 32px; }
     .menu .btn, .menu-btn, .toggle { display: none; }
@@ -128,7 +129,7 @@
     .flow-ends li { display: flex; align-items: center; gap: 10px; height: 48px; font-weight: 500; }
     .flow-ends.from li { justify-content: space-between; height: 80px; }
     .flow-ends.from li::after, .flow-ends.to li::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
-    .flow-lines { width: calc(100% + 10px); height: 240px; margin-left: -5px; }
+    .flow-lines { stroke: var(--ink); width: calc(100% + 10px); height: 240px; margin-left: -5px; }
     .flow-apis { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); height: 240px; text-align: center; }
     .flow-apis::before { content: ''; position: absolute; left: 0; right: 0; top: 119px; height: 2px; background: var(--ink); }
     .flow-apis li { position: relative; display: grid; grid-template-rows: minmax(0, 1fr) 22px minmax(0, 1fr); justify-items: center; }
@@ -176,7 +177,7 @@
     .employer h3 { font-size: 24px; line-height: 1.25; }
     .job { display: grid; grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1.5fr); column-gap: 32px; padding: 24px 0; border-top: 1px solid var(--line); }
     .job h4 { font-size: 19px; line-height: 1.45; }
-    .job .now { color: var(--blue); font-weight: 500; }
+    .job .now { color: var(--link); font-weight: 500; }
     .past { gap: 24px 40px; padding-top: 32px; }
     .past article { padding-top: 20px; border-top: 1px solid var(--line); }
     .past h4 { margin-top: 4px; font-size: 19px; line-height: 1.35; }
@@ -201,14 +202,14 @@
     footer { background: var(--ink); color: #fff; }
     footer .sec { padding-bottom: 40px; }
     footer h2 { padding-bottom: 0; font-size: clamp(38px, 5.6vw, 76px); line-height: 1.05; letter-spacing: -0.03em; }
-    footer h2 + p { margin-top: 20px; color: #d1d5db; font-size: 18px; }
+    footer h2 + p { margin-top: 20px; color: #d4d4d4; font-size: 18px; }
     footer a { color: #fff; }
-    footer a:hover { color: #d1d5db; }
+    footer a:hover { color: #d4d4d4; }
     footer a:focus-visible { outline-color: #fff; }
     .contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 48px; padding: 28px 0 64px; }
     .contact .email { font-size: clamp(21px, 2.2vw, 28px); }
     .contact .links { gap: 0 28px; }
-    .legal { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-top: 28px; border-top: 1px solid #374151; color: #d1d5db; font-size: 16px; }
+    .legal { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-top: 28px; border-top: 1px solid #404040; color: #d4d4d4; font-size: 16px; }
 
     /* PHONES */
     @media (max-width: 760px) {
@@ -243,7 +244,7 @@
 
 <header id="top">
   <nav class="bar" aria-label="Main">
-    <a class="logo" href="#top"><svg aria-hidden="true" viewBox="4 8 87 48" width="43.5" height="24"><path fill="#111827" d="M4 8H44V18H29V56H19V18H4ZM48 8H58V56H48ZM62 32 79 8H91L74 32 91 56H79Z"/></svg>Talha Khalid</a>
+    <a class="logo" href="#top"><svg aria-hidden="true" viewBox="4 8 87 48" width="43.5" height="24"><path d="M4 8H44V18H29V56H19V18H4ZM48 8H58V56H48ZM62 32 79 8H91L74 32 91 56H79Z"/></svg>Talha Khalid</a>
     <div class="menu" id="menu">
       <a href="#clients">Clients</a>
       <a href="#products">Products</a>
@@ -281,7 +282,7 @@
         <li>Storefront</li>
         <li>Webhooks</li>
       </ul>
-      <svg class="flow-lines" aria-hidden="true" viewBox="0 0 100 240" preserveAspectRatio="none" fill="none" stroke="#111827" stroke-width="2">
+      <svg class="flow-lines" aria-hidden="true" viewBox="0 0 100 240" preserveAspectRatio="none" fill="none" stroke-width="2">
         <path vector-effect="non-scaling-stroke" d="M0 40 C60 40 40 120 100 120"/>
         <path vector-effect="non-scaling-stroke" d="M0 120 H100"/>
         <path vector-effect="non-scaling-stroke" d="M0 200 C60 200 40 120 100 120"/>
@@ -291,7 +292,7 @@
         <li><strong>Process API</strong><span>Anypoint MQ, VM queues</span></li>
         <li><strong>System API</strong><span>Composite and Bulk APIs</span></li>
       </ol>
-      <svg class="flow-lines" aria-hidden="true" viewBox="0 0 100 240" preserveAspectRatio="none" fill="none" stroke="#111827" stroke-width="2">
+      <svg class="flow-lines" aria-hidden="true" viewBox="0 0 100 240" preserveAspectRatio="none" fill="none" stroke-width="2">
         <path vector-effect="non-scaling-stroke" d="M0 120 C60 120 40 24 100 24"/>
         <path vector-effect="non-scaling-stroke" d="M0 120 C60 120 40 72 100 72"/>
         <path vector-effect="non-scaling-stroke" d="M0 120 H100"/>
