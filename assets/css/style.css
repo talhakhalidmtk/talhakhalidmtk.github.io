@@ -508,8 +508,12 @@ main {
 .about-text p { margin-bottom: 15px; }
 
 @media (max-width: 579px) {
-  .about-text h1 { font-size: 22px; line-height: 1.35; margin-bottom: 6px; }
-  .navbar-link { font-size: 14px; padding: 16px 10px; }
+  .about-text { color: hsl(0, 0%, 90%); font-size: 17px; font-weight: 400; line-height: 1.7; }
+  .about-text h1 { font-size: 22px; line-height: 1.35; margin: 28px 0 8px; }
+  .navbar-link { font-size: 16px; padding: 16px 10px; }
+  .navbar { background: hsl(240, 1%, 17%); }
+  /* Sits above the post on phones, so it no longer covers the text */
+  .calendly-badge-widget { position: static !important; padding: 12px 12px 0; }
 }
 
 

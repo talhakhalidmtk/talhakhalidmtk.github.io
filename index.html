@@ -8,7 +8,7 @@
   <meta name="keywords" content="Muhammad Talha Khalid, Senior Integration Consultant, Integration Engineer, MuleSoft Developer, MuleSoft Certified, Salesforce Integration, Oracle, SAP, Azure, Python Developer, FastAPI, Kinlyze, MuleScope, Lahore Pakistan">
   <meta name="author" content="Muhammad Talha Khalid">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f7f8f9">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://talhakhalidmtk.me/">
 
   <!-- Favicon -->
@@ -67,180 +67,173 @@
   }
   </script>
 
+  <script>document.documentElement.classList.add('js')</script>
   <style>
     :root {
-      --ink: #0f1320;
-      --grey: #555d6e;
-      --line: #d7dbe2;
-      --ground: #f7f8f9;
-      --accent: #0b5cc0;
-      --accent-dark: #083f86;
-      --on-ink: #b9c0cf;
-      --space: clamp(56px, 5.4vw, 78px);
+      --ink: #111827;
+      --grey: #4b5563;
+      --line: #dde1e7;
+      --soft: #f3f4f6;
+      --blue: #1d4ed8;
+      --blue-dark: #1e3a8a;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-    body { margin: 0; background: var(--ground); color: var(--ink); font: 400 17px/1.6 'IBM Plex Sans', system-ui, sans-serif; }
-    h1, h2, h3, h4, p, ul { margin: 0; }
-    h1, h2, h3, h4 { font-weight: 500; }
-    img { display: block; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    body { margin: 0; background: var(--ink); color: var(--ink); font: 400 17px/1.55 'IBM Plex Sans', Arial, sans-serif; }
+    header, main { background: #fff; }
+    h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+    h1, h2, h3, h4 { font-weight: 600; }
+    img, svg { display: block; }
+
+    /* LINKS AND BUTTONS */
+    a { display: inline-flex; align-items: center; min-height: 44px; color: var(--blue); font-weight: 500; text-underline-offset: 5px; }
+    a:hover { color: var(--blue-dark); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    .btn { justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: var(--ink); color: #fff; text-decoration: none; }
+    .btn:hover { background: #1f2937; color: #fff; }
+    .links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+    .skip-link { position: absolute; left: 16px; top: -80px; z-index: 6; padding: 0 18px; border-radius: 8px; background: var(--ink); color: #fff; }
+    .skip-link:focus { top: 8px; color: #fff; }
 
     /* LAYOUT */
-    .wrap { max-width: 1260px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
-    .section { padding-top: var(--space); padding-bottom: var(--space); }
-    .sheet { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .split { display: flex; flex-wrap: wrap; }
-    .split > * { min-width: 0; }
-
-    /* TEXT */
-    h2 { font-size: clamp(34px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.035em; text-wrap: balance; }
-    .title { font-size: 28px; line-height: 1.2; letter-spacing: -0.025em; }
-    .text { color: var(--grey); }
-    .text-sm { color: var(--grey); font-size: 16px; }
-    .stack { color: var(--grey); font-size: 15px; }
-    .link { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 500; text-decoration: underline 1px; text-underline-offset: 5px; overflow-wrap: anywhere; }
-    .link:hover { color: var(--accent-dark); }
-    .links { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 10px; }
-    .bullets { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; padding-left: 18px; color: var(--grey); line-height: 1.5; }
+    /* 1200px of content, with the side padding outside it */
+    .sec, .bar { box-sizing: content-box; }
+    .sec { max-width: 1200px; margin: 0 auto; padding: 96px clamp(20px, 5vw, 72px); }
+    .band { border-top: 1px solid var(--line); }
+    .grey { color: var(--grey); text-wrap: pretty; }
+    h2 { padding-bottom: 40px; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.02em; }
 
     /* HEADER */
-    .skip-link { position: absolute; left: 16px; top: -80px; z-index: 1; padding: 12px 18px; border-radius: 6px; background: var(--ink); color: #fff; }
-    .skip-link:focus { top: 12px; }
-    .header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-top: 16px; padding-bottom: 16px; }
-    .header a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; }
-    .header .logo { gap: 11px; font-weight: 500; }
-    .header nav { display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 2.4vw, 30px); font-size: 16px; }
-    .header nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+    header { position: relative; border-bottom: 1px solid var(--line); }
+    .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 1200px; margin: 0 auto; padding: 12px clamp(20px, 5vw, 72px); }
+    .bar a:not(.btn) { color: var(--ink); text-decoration: none; }
+    .bar a:not(.btn):hover { color: var(--blue); }
+    .bar .logo { gap: 14px; font-size: 18px; font-weight: 600; }
+    .menu { display: flex; gap: 32px; }
+    .menu .btn, .menu-btn, .toggle { display: none; }
 
-    /* HERO */
-    .hero { padding-top: clamp(48px, 5.6vw, 80px); }
-    .hero h1 { margin-left: -0.03em; font-size: clamp(46px, 10.2vw, 136px); line-height: 0.96; letter-spacing: -0.05em; }
-    .hero .split { gap: 28px 64px; margin-top: clamp(32px, 5vw, 64px); }
-    .hero .role { flex: 1 1 320px; font-size: clamp(22px, 2.4vw, 28px); font-weight: 500; line-height: 1.3; letter-spacing: -0.02em; text-wrap: balance; }
-    .hero .intro { flex: 1.4 1 min(420px, 100%); }
-    .hero .intro > p { color: var(--grey); font-size: 20px; line-height: 1.55; }
-    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 28px; }
-    .btn { display: inline-flex; align-items: center; min-height: 50px; padding: 0 26px; border-radius: 6px; background: var(--accent); color: #fff; font-weight: 500; text-decoration: none; }
-    .btn:hover { background: var(--accent-dark); }
+    /* INTRODUCTION */
+    .intro { padding-bottom: 72px; }
+    .intro-text { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 64px; }
+    h1 { font-size: clamp(44px, 6.6vw, 92px); line-height: 1; letter-spacing: -0.035em; }
+    .pitch { flex: 1 1 320px; max-width: 420px; }
+    .pitch .role { margin-bottom: 12px; font-size: 20px; font-weight: 600; line-height: 1.35; }
+    .pitch .grey { font-size: 18px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 24px; }
 
-    /* API LAYERS */
-    .layers { padding-top: var(--space); }
-    .layers-track { position: relative; }
-    .layers ol { display: grid; grid-template-columns: repeat(5, 1fr); margin: 0; padding: 0; list-style: none; }
-    .layers li { position: relative; padding: 26px 20px 28px 0; border-top: 1px solid var(--ink); }
-    .layers li::before { content: ''; position: absolute; left: 0; top: -6px; width: 11px; height: 11px; border-radius: 50%; background: var(--ink); }
-    .layers strong { display: block; font-size: 18px; font-weight: 600; line-height: 1.35; }
-    .layers li span { display: block; margin-top: 4px; color: var(--grey); font-size: 15px; line-height: 1.5; }
-    /* The dot sits at the right end of a full-width strip, so sliding the strip moves the dot along the line */
-    .pulse { position: absolute; left: 0; right: 0; top: -6px; height: 13px; pointer-events: none; animation: run 5s cubic-bezier(.5, 0, .5, 1) infinite; }
-    .pulse::after { content: ''; position: absolute; right: 0; width: 13px; height: 13px; border-radius: 50%; background: var(--accent); }
-    @keyframes run { from { transform: translateX(calc(-100% + 13px)); } to { transform: none; } }
-
-    /* ABOUT */
-    .about { padding-top: clamp(48px, 5vw, 72px); padding-bottom: var(--space); }
-    .about .split { gap: 48px 80px; }
-    .about .story { flex: 1.7 1 min(480px, 100%); }
-    .about .figures { flex: 1 1 280px; }
-    .about .lead { margin-bottom: 24px; font-size: clamp(23px, 2.7vw, 32px); line-height: 1.35; letter-spacing: -0.02em; text-wrap: pretty; }
-    .about .story .text + .text { margin-top: 14px; }
-    .about .figure { font-size: clamp(64px, 8vw, 104px); line-height: 0.95; letter-spacing: -0.055em; }
-    .about .figure + .text { margin-top: 10px; }
-    .about .text + .figure { margin-top: 32px; }
-
-    /* PRODUCTS */
-    .products { display: flex; flex-direction: column; gap: clamp(48px, 4vw, 56px); margin-top: clamp(28px, 3vw, 40px); }
-    .product h3 { font-size: 24px; line-height: 1.15; letter-spacing: -0.025em; }
-    .product .kind { margin-top: 6px; font-size: 16px; font-weight: 500; }
-    .product .text, .product .text-sm { margin-top: 14px; }
-    .product .stack { margin-top: 10px; }
-    .shot { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 6px; }
-    .shot img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; filter: grayscale(1); transition: filter .35s; }
-    .shot:hover img, .shot:focus-visible img { filter: none; }
-    .product-lead { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 56px; }
-    .product-lead > .shot-side { flex: 999 1 min(560px, 100%); min-width: 0; }
-    .product-lead > .words { flex: 1 1 320px; min-width: 0; }
-    .product-lead h3 { font-size: 40px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 56px; }
-    .grid-2 h3 { font-size: 28px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr)); gap: 56px 40px; }
-    .grid-2 .product, .grid-3 .product { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+    /* INTEGRATION DIAGRAM */
+    .flow { display: grid; grid-template-columns: 116px minmax(40px, 1fr) minmax(0, 5fr) minmax(40px, 1fr) 108px; align-items: center; margin-top: 72px; padding-top: 48px; border-top: 1px solid var(--line); }
+    .flow-ends li { display: flex; align-items: center; gap: 10px; height: 48px; font-weight: 500; }
+    .flow-ends.from li { justify-content: space-between; height: 80px; }
+    .flow-ends.from li::after, .flow-ends.to li::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
+    .flow-lines { width: calc(100% + 10px); height: 240px; margin-left: -5px; }
+    .flow-apis { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); height: 240px; text-align: center; }
+    .flow-apis::before { content: ''; position: absolute; left: 0; right: 0; top: 119px; height: 2px; background: var(--ink); }
+    .flow-apis li { position: relative; display: grid; grid-template-rows: minmax(0, 1fr) 22px minmax(0, 1fr); justify-items: center; }
+    .flow-apis li::before { content: ''; grid-row: 2; width: 22px; height: 22px; border: 2px solid var(--ink); border-radius: 50%; background: #fff; }
+    .flow-apis strong { grid-row: 1; align-self: end; padding-bottom: 12px; font-size: 20px; font-weight: 600; line-height: 1.2; }
+    .flow-apis span { grid-row: 3; padding: 12px 8px 0; color: var(--grey); font-size: 16px; line-height: 1.4; }
 
     /* CLIENT WORK */
-    .clients h2 { margin-bottom: clamp(28px, 4vw, 52px); }
-    .client { display: flex; flex-wrap: wrap; gap: 10px 48px; padding: 24px 0; border-top: 1px solid var(--line); }
-    .client h3 { flex: 1 1 210px; }
-    .client .text { flex: 3 1 min(460px, 100%); min-width: 0; }
-    .client .side { flex: 1 1 210px; min-width: 0; }
-    .clients .grid-3 { gap: 36px 40px; padding: 32px 0 28px; border-top: 1px solid var(--line); }
-    .clients .grid-3 h3 { font-size: 22px; line-height: 1.25; letter-spacing: -0.02em; }
-    .clients .grid-3 .text-sm, .clients .grid-3 .stack, .earlier .stack { margin-top: 8px; }
-    .earlier { display: flex; flex-wrap: wrap; gap: 28px 48px; padding-top: 32px; border-top: 1px solid var(--line); }
-    .earlier h3 { flex: 1 1 210px; font-size: 18px; line-height: 1.4; }
-    .earlier > div { flex: 4 1 min(560px, 100%); min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 28px 48px; }
-    .earlier h4 { font-size: 20px; }
-    .earlier .text-sm { margin-top: 6px; }
+    .clients { padding-top: 40px; }
+    .clients-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px 64px; padding-bottom: 40px; }
+    .clients-head h2 { padding-bottom: 0; }
+    .clients-head p { flex: 0 1 560px; font-size: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 40px; }
+    .client { display: flex; flex-direction: column; align-items: flex-start; padding-top: 20px; border-top: 2px solid var(--ink); }
+    .client h3 { margin-bottom: 10px; font-size: 26px; line-height: 1.2; letter-spacing: -0.01em; }
+    .client p { margin-bottom: 8px; }
+
+    /* PRODUCTS */
+    .products { display: flex; flex-direction: column; gap: 40px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 40px; }
+    .product { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    .well { padding: 24px 24px 0; border-bottom: 1px solid var(--line); background: var(--soft); }
+    .well img { width: 100%; height: auto; aspect-ratio: 2278 / 1284; object-fit: cover; object-position: top; border: 1px solid #c9ced6; border-bottom-width: 0; border-radius: 8px 8px 0 0; filter: grayscale(1); }
+    .product-text { flex: 1; display: flex; flex-direction: column; padding: 24px; }
+    .product h3 { font-size: 26px; line-height: 1.15; letter-spacing: -0.015em; }
+    .product .kind { margin-top: 6px; font-size: 16px; font-weight: 500; }
+    .product .grey { margin: 12px 0 8px; }
+    .product .links { margin-top: auto; }
+    .product.lead { flex-flow: row wrap; }
+    .lead .product-text { flex: 1 1 280px; justify-content: center; padding: clamp(24px, 3vw, 40px); }
+    .lead .links { margin-top: 0; }
+    .lead h3 { font-size: 38px; }
+    .lead .well { flex: 2 1 300px; display: flex; align-items: flex-end; min-width: 0; padding: 40px 40px 0; border-bottom: 0; }
+    .lead picture { width: 100%; }
+
+    .more { padding-top: 72px; }
+    .more h3 { padding-bottom: 20px; border-bottom: 2px solid var(--ink); font-size: 26px; line-height: 1.2; letter-spacing: -0.01em; }
+    .project { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr) 150px; column-gap: 32px; align-items: center; min-height: 61px; border-bottom: 1px solid var(--line); }
+    .project h4 { padding: 8px 0; font-size: 19px; }
+    .project .grey { text-wrap: wrap; }
 
     /* EXPERIENCE */
-    .employer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 32px; margin: clamp(28px, 3.4vw, 44px) 0 20px; }
-    .employer h3 { font-size: 28px; letter-spacing: -0.025em; }
-    .job { display: flex; flex-wrap: wrap; gap: 6px 48px; padding: 22px 0; border-top: 1px solid var(--line); }
-    .job .date { flex: 1 1 170px; font-size: 16px; line-height: 1.9; }
-    .job .date.now { font-weight: 500; }
-    .job .date.now::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-right: 9px; border-radius: 50%; background: var(--accent); }
-    .job > div { flex: 6 1 min(560px, 100%); min-width: 0; }
-    .job h4 { font-size: 23px; line-height: 1.3; letter-spacing: -0.015em; }
-    .past-jobs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 44px 48px; margin-top: 28px; padding-top: 44px; border-top: 1px solid var(--ink); }
-    .past-jobs .date { font-size: 16px; }
-    .past-jobs h3 { margin-top: 6px; font-size: 21px; line-height: 1.3; letter-spacing: -0.015em; }
-    .past-jobs .text-sm { margin-top: 4px; }
-    .past-jobs .bullets { font-size: 16px; }
+    .experience h2 { padding-bottom: 32px; }
+    .employer { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 32px; padding-bottom: 20px; }
+    .employer h3 { font-size: 24px; line-height: 1.25; }
+    .job { display: grid; grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1.5fr); column-gap: 32px; padding: 24px 0; border-top: 1px solid var(--line); }
+    .job h4 { font-size: 19px; line-height: 1.45; }
+    .job .now { color: var(--blue); font-weight: 500; }
+    .past { gap: 24px 40px; padding-top: 32px; }
+    .past article { padding-top: 20px; border-top: 1px solid var(--line); }
+    .past h4 { margin-top: 4px; font-size: 19px; line-height: 1.35; }
+    .past h4 + p { margin-top: 2px; }
+    .past .detail { margin-top: 8px; }
 
-    /* SKILLS */
-    .skills { padding-top: var(--space); }
-    .skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px; margin-top: clamp(32px, 4vw, 52px); }
-    .skill-grid h3 { color: var(--grey); font-size: 16px; font-weight: 400; }
-    .skill-grid .main { margin-top: 10px; font-size: 20px; font-weight: 500; line-height: 1.35; letter-spacing: -0.015em; }
-    .skill-grid .text-sm { margin-top: 12px; }
-
-    /* CREDENTIALS */
-    .credentials .split { gap: 56px 72px; margin-top: clamp(32px, 4vw, 52px); }
-    .credentials .split > * { flex: 1 1 min(420px, 100%); }
-    .credentials .title + .text { margin-top: 8px; }
-    .credentials .abstract { margin: 16px 0 8px; }
-    .certs { margin-top: 28px; padding: 0; list-style: none; border-bottom: 1px solid var(--line); }
-    .certs li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 24px; padding: 16px 0; border-top: 1px solid var(--line); line-height: 1.5; }
+    /* SKILLS AND CREDENTIALS */
+    .skills h2, .credentials h2 { padding-bottom: 32px; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 24px 40px; }
+    .skills dt { color: var(--grey); }
+    .skills dd { margin-top: 6px; font-size: 19px; font-weight: 500; line-height: 1.45; }
+    .skills + h2 { padding-top: 88px; }
+    .creds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px 64px; }
+    .creds h3 { font-size: 22px; line-height: 1.3; }
+    .creds h3 + p { margin-top: 4px; text-wrap: wrap; }
+    .creds .abstract { margin-top: 12px; text-wrap: pretty; }
+    .certs { margin-top: 16px; }
+    .certs li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 32px; padding: 18px 0; border-top: 1px solid var(--line); }
     .certs strong { font-weight: 500; }
-    .certs span { color: var(--grey); }
 
     /* CONTACT */
-    .contact { background: var(--ink); color: #fff; }
-    .contact .wrap { padding-top: clamp(64px, 6vw, 86px); padding-bottom: 40px; }
-    .contact h2 { margin-left: -0.03em; font-size: clamp(46px, 9.4vw, 120px); line-height: 0.98; letter-spacing: -0.05em; }
-    .contact .split { gap: 32px 72px; margin-top: clamp(36px, 5vw, 64px); }
-    .contact .split > p { flex: 1 1 320px; color: var(--on-ink); font-size: 19px; line-height: 1.55; }
-    .contact .split > div { flex: 1.4 1 min(420px, 100%); }
-    .contact a { color: #fff; font-weight: 500; text-decoration: underline 1px; text-underline-offset: 6px; }
-    .contact a:hover { text-decoration-color: transparent; }
-    .contact .email { display: inline-block; padding: 6px 0 12px; font-size: clamp(22px, 3.2vw, 38px); line-height: 1.25; letter-spacing: -0.025em; text-decoration-thickness: 2px; text-underline-offset: 8px; }
-    .contact .profiles { display: flex; flex-wrap: wrap; gap: 0 30px; margin-top: 18px; }
-    .contact .profiles a { display: inline-flex; align-items: center; min-height: 44px; font-size: 18px; }
-    .contact .small { margin-top: 52px; color: var(--on-ink); font-size: 15px; }
-    .contact :focus-visible { outline-color: #fff; }
+    footer { background: var(--ink); color: #fff; }
+    footer .sec { padding-bottom: 40px; }
+    footer h2 { padding-bottom: 0; font-size: clamp(38px, 5.6vw, 76px); line-height: 1.05; letter-spacing: -0.03em; }
+    footer h2 + p { margin-top: 20px; color: #d1d5db; font-size: 18px; }
+    footer a { color: #fff; }
+    footer a:hover { color: #d1d5db; }
+    footer a:focus-visible { outline-color: #fff; }
+    .contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 48px; padding: 28px 0 64px; }
+    .contact .email { font-size: clamp(21px, 2.2vw, 28px); }
+    .contact .links { gap: 0 28px; }
+    .legal { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-top: 28px; border-top: 1px solid #374151; color: #d1d5db; font-size: 16px; }
 
-    /* The API layers read top to bottom once five columns no longer fit */
-    @media (max-width: 1090px) {
-      .pulse { display: none; }
-      .layers ol { grid-template-columns: 1fr; margin-left: 5px; }
-      .layers li { padding: 0 0 26px 26px; border-top: 0; border-left: 1px solid var(--ink); }
-      .layers li:last-child { padding-bottom: 0; border-color: transparent; }
-      .layers li::before { left: -6px; top: 7px; }
-    }
+    /* PHONES */
+    @media (max-width: 760px) {
+      .sec, footer .sec { padding-top: 56px; padding-bottom: 56px; }
+      .clients { padding-top: 0; }
+      .flow, .clients-head p { display: none; }
 
-    @media (prefers-reduced-motion: reduce) {
-      .pulse { animation: none; }
-      .shot img { transition: none; }
+      .js .menu-btn { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin-right: -12px; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; }
+      .menu-btn .close, .menu-open .menu-btn .open { display: none; }
+      .menu-open .menu-btn .close { display: block; }
+      .js .menu { display: none; position: absolute; z-index: 5; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; padding: 8px 20px 24px; background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); box-shadow: 0 16px 32px rgba(17, 24, 39, 0.12); }
+      .js .menu-open .menu { display: flex; }
+      .js .menu a:not(.btn) { min-height: 57px; border-bottom: 1px solid var(--line); font-size: 20px; }
+      .js .menu .btn { display: inline-flex; margin-top: 24px; }
+      html:not(.js) .bar, html:not(.js) .menu { flex-wrap: wrap; gap: 0 20px; }
+
+      .well, .lead .well { padding: 16px 16px 0; }
+      .lead .well { order: -1; }
+
+      /* Project and job details stay hidden until their button is tapped */
+      .js .fold:not(.open) .detail { display: none; }
+      .js .toggle { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: 24px; border: 1px solid #9ca3af; border-radius: 8px; background: #fff; color: var(--ink); font: inherit; font-weight: 500; cursor: pointer; }
+      .project { grid-template-columns: minmax(0, 1fr) auto; min-height: 77px; padding: 8px 0; }
+      .project .detail { grid-column: 1 / -1; grid-row: 2; padding-bottom: 8px; }
+      .job { grid-template-columns: minmax(0, 1fr); row-gap: 4px; padding: 16px 0; }
     }
   </style>
 </head>
@@ -248,360 +241,351 @@
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="wrap header">
-  <a class="logo" href="#hero"><img src="assets/images/logo.svg" alt="" width="30" height="30">Talha Khalid</a>
-  <nav aria-label="Main">
-    <a href="#projects">Products</a>
-    <a href="#clients">Clients</a>
-    <a href="#experience">Experience</a>
-    <a href="#credentials">Credentials</a>
-    <a href="#contact">Contact</a>
+<header id="top">
+  <nav class="bar" aria-label="Main">
+    <a class="logo" href="#top"><svg aria-hidden="true" viewBox="4 8 87 48" width="43.5" height="24"><path fill="#111827" d="M4 8H44V18H29V56H19V18H4ZM48 8H58V56H48ZM62 32 79 8H91L74 32 91 56H79Z"/></svg>Talha Khalid</a>
+    <div class="menu" id="menu">
+      <a href="#clients">Clients</a>
+      <a href="#products">Products</a>
+      <a href="#experience">Experience</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="mailto:talhakhalidmtk@gmail.com">Email me</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <svg class="open" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7H21M3 17H21"/></svg>
+      <svg class="close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5 19 19M19 5 5 19"/></svg>
+    </button>
   </nav>
 </header>
 
 <main id="main">
 
-  <!-- HERO -->
-  <section class="wrap hero" id="hero">
-    <h1>Muhammad<br>Talha Khalid</h1>
-    <div class="split">
-      <p class="role">Senior Integration Consultant,<br>MuleSoft Certified</p>
-      <div class="intro">
-        <p>I connect systems that matter. I build event-driven, API-led integrations across MuleSoft, Salesforce, Oracle, SAP, Stripe, and Azure, so data flows reliably at scale. Currently at Systems Limited, Lahore.</p>
+  <!-- INTRODUCTION -->
+  <section class="sec intro" id="about" aria-label="Introduction">
+    <div class="intro-text">
+      <h1>Muhammad<br>Talha Khalid</h1>
+      <div class="pitch">
+        <p class="role">Senior Integration Consultant,<br>MuleSoft Certified</p>
+        <p class="grey">I build event-driven, API-led integrations across Salesforce, Oracle, SAP, Stripe, and Azure. Currently at Systems Limited, Lahore.</p>
         <div class="actions">
           <a class="btn" href="mailto:talhakhalidmtk@gmail.com">Email me</a>
-          <a class="link" href="https://www.salesforce.com/trailblazer/talhakhalidmtk" target="_blank" rel="noopener">Trailhead profile</a>
+          <a href="https://www.salesforce.com/trailblazer/talhakhalidmtk" target="_blank" rel="noopener">Trailhead profile</a>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- API LAYERS -->
-  <section class="wrap layers" aria-label="How my integrations are structured">
-    <div class="layers-track">
-      <ol>
-        <li><strong>Apps and channels</strong><span>Mobile app, storefront, webhooks</span></li>
+    <div class="flow" role="group" aria-label="How my integrations are structured">
+      <ul class="flow-ends from">
+        <li>Mobile app</li>
+        <li>Storefront</li>
+        <li>Webhooks</li>
+      </ul>
+      <svg class="flow-lines" aria-hidden="true" viewBox="0 0 100 240" preserveAspectRatio="none" fill="none" stroke="#111827" stroke-width="2">
+        <path vector-effect="non-scaling-stroke" d="M0 40 C60 40 40 120 100 120"/>
+        <path vector-effect="non-scaling-stroke" d="M0 120 H100"/>
+        <path vector-effect="non-scaling-stroke" d="M0 200 C60 200 40 120 100 120"/>
+      </svg>
+      <ol class="flow-apis">
         <li><strong>Experience API</strong><span>HMAC validation, API policies</span></li>
         <li><strong>Process API</strong><span>Anypoint MQ, VM queues</span></li>
         <li><strong>System API</strong><span>Composite and Bulk APIs</span></li>
-        <li><strong>Enterprise systems</strong><span>Salesforce, Oracle, SAP, Stripe, Azure</span></li>
       </ol>
-      <span class="pulse" aria-hidden="true"></span>
+      <svg class="flow-lines" aria-hidden="true" viewBox="0 0 100 240" preserveAspectRatio="none" fill="none" stroke="#111827" stroke-width="2">
+        <path vector-effect="non-scaling-stroke" d="M0 120 C60 120 40 24 100 24"/>
+        <path vector-effect="non-scaling-stroke" d="M0 120 C60 120 40 72 100 72"/>
+        <path vector-effect="non-scaling-stroke" d="M0 120 H100"/>
+        <path vector-effect="non-scaling-stroke" d="M0 120 C60 120 40 168 100 168"/>
+        <path vector-effect="non-scaling-stroke" d="M0 120 C60 120 40 216 100 216"/>
+      </svg>
+      <ul class="flow-ends to">
+        <li>Salesforce</li>
+        <li>Oracle</li>
+        <li>SAP</li>
+        <li>Stripe</li>
+        <li>Azure</li>
+      </ul>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="wrap about" id="about" aria-label="About">
-    <div class="split">
-      <div class="story">
-        <p class="lead">I have 4+ years in software engineering, including 3.5 years in MuleSoft integration, working with real estate, retail, education, and energy clients.</p>
-        <p class="text">My work spans two disciplines: MuleSoft / Anypoint Platform for enterprise integration, and Python (FastAPI, Django) for backend services and automation pipelines. Both serve the same goal: systems that don't break.</p>
-        <p class="text">Before Systems Limited, I worked across EdTech, fintech, and large-scale scraping projects, building a strong foundation in performance, data integrity, and async processing.</p>
-      </div>
-      <div class="figures">
-        <p class="figure">50,000</p>
-        <p class="text">concurrent requests, scaling Oracle transactions for Aldar</p>
-        <p class="figure">13</p>
-        <p class="text">schools connected</p>
-      </div>
+  <!-- CLIENT WORK -->
+  <section class="sec clients" id="clients">
+    <div class="clients-head">
+      <h2>Client work</h2>
+      <p class="grey">4+ years in software engineering, 3.5 of them in MuleSoft integration, for real estate, retail, education, and energy clients.</p>
+    </div>
+    <div class="grid-3">
+      <article class="client">
+        <h3>Aldar</h3>
+        <p class="grey">Led the integration architecture connecting Salesforce, Oracle, SAP, Stripe, and Azure across retail, loyalty, education, and real estate.</p>
+        <a href="https://www.aldar.com/en/explore-aldar/live-aldar" target="_blank" rel="noopener">aldar.com</a>
+      </article>
+      <article class="client">
+        <h3>Sapphire Retail</h3>
+        <p class="grey">Three-tier API-led architecture connecting couriers, Commerce Cloud, Sales Cloud, and OMS Cloud, with automated order processing.</p>
+        <a href="https://pk.sapphireonline.pk/" target="_blank" rel="noopener">sapphireonline.pk</a>
+      </article>
+      <article class="client">
+        <h3>BoilerJuice</h3>
+        <p class="grey">Salesforce data migration for a UK energy client, integrating MySQL and PostgreSQL on CloudHub 2.0.</p>
+        <a href="https://www.boilerjuice.com/" target="_blank" rel="noopener">boilerjuice.com</a>
+      </article>
     </div>
   </section>
 
   <!-- PRODUCTS -->
-  <section class="sheet" id="projects">
-    <div class="wrap section">
+  <section class="band" id="products">
+    <div class="sec" id="projects">
       <h2>Products I've built</h2>
       <div class="products">
-        <article class="product product-lead">
-          <div class="shot-side"><a class="shot" href="https://www.kinlyze.com/" target="_blank" rel="noopener"><img src="assets/images/work/kinlyze.webp" alt="Kinlyze home page" width="1200" height="675" loading="lazy" decoding="async"></a></div>
-          <div class="words">
+        <article class="product lead">
+          <div class="product-text">
             <h3>Kinlyze</h3>
             <p class="kind">My own product, as founder</p>
-            <p class="text">Code ownership intelligence for engineering teams. Maps knowledge concentration risk across a codebase, surfacing bus factor scores and heat maps to help teams prevent knowledge loss when engineers leave. Designed and developed end-to-end, from backend architecture to product delivery.</p>
-            <div class="links"><a class="link" href="https://www.kinlyze.com/" target="_blank" rel="noopener">kinlyze.com</a></div>
+            <p class="grey">Maps who holds the critical knowledge in a codebase, so teams don't lose it when engineers leave.</p>
+            <div class="links"><a href="https://www.kinlyze.com/" target="_blank" rel="noopener">kinlyze.com</a></div>
+          </div>
+          <div class="well">
+            <picture>
+              <source media="(max-width: 760px)" srcset="assets/images/work/kinlyze-phone.webp" width="860" height="485">
+              <img src="assets/images/work/kinlyze.webp" alt="Kinlyze home page: Know who really understands your code" width="1200" height="675" loading="lazy" decoding="async">
+            </picture>
           </div>
         </article>
         <div class="grid-2">
           <article class="product">
-            <a class="shot" href="https://mulescope.talhakhalidmtk.me/" target="_blank" rel="noopener"><img src="assets/images/work/mulescope.webp" alt="MuleScope home page" width="1200" height="794" loading="lazy" decoding="async"></a>
-            <div>
+            <div class="well">
+              <picture>
+                <source media="(max-width: 760px)" srcset="assets/images/work/mulescope-phone.webp" width="860" height="485">
+                <img src="assets/images/work/mulescope.webp" alt="MuleScope home page: Every API call your Mule app made, extracted from the log" width="1200" height="794" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-text">
               <h3>MuleScope</h3>
               <p class="kind">My own product, open source</p>
-              <p class="text-sm">MuleSoft log analyzer. Detects every HTTP Listener and Requester call in raw Mule logs, reconstructs the request and response payloads, and turns production logs into API tests with one-click Postman v2.1 export.</p>
-              <div class="links"><a class="link" href="https://mulescope.talhakhalidmtk.me/" target="_blank" rel="noopener">mulescope.talhakhalidmtk.me</a><a class="link" href="https://github.com/talhakhalidmtk/mulescope" target="_blank" rel="noopener" aria-label="MuleScope on GitHub">GitHub</a></div>
+              <p class="grey">Turns raw MuleSoft logs into API tests, with one-click Postman export.</p>
+              <div class="links"><a href="https://mulescope.talhakhalidmtk.me/" target="_blank" rel="noopener">mulescope.talhakhalidmtk.me</a><a href="https://github.com/talhakhalidmtk/mulescope" target="_blank" rel="noopener" aria-label="MuleScope on GitHub">GitHub</a></div>
             </div>
           </article>
           <article class="product">
-            <a class="shot" href="https://psx.talhakhalidmtk.me/" target="_blank" rel="noopener"><img src="assets/images/work/psx.webp" alt="PSX Signal Scanner home page" width="1200" height="675" loading="lazy" decoding="async"></a>
-            <div>
+            <div class="well">
+              <picture>
+                <source media="(max-width: 760px)" srcset="assets/images/work/psx-phone.webp" width="860" height="485">
+                <img src="assets/images/work/psx.webp" alt="PSX Signal Scanner showing buy and sell levels for listed stocks" width="1200" height="675" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-text">
               <h3>PSX Signal Scanner</h3>
               <p class="kind">My own product</p>
-              <p class="text-sm">Rule-based signal scanner for the Pakistan Stock Exchange. A Python engine scores stocks on trend, momentum, and support/resistance, and a live dashboard shows the buy and sell levels. For research and education only, not investment advice.</p>
-              <p class="stack">Python, Pandas, Next.js, PostgreSQL</p>
-              <div class="links"><a class="link" href="https://psx.talhakhalidmtk.me/" target="_blank" rel="noopener">psx.talhakhalidmtk.me</a></div>
+              <p class="grey">Rule-based buy and sell signals for the Pakistan Stock Exchange. For research and education only, not investment advice.</p>
+              <div class="links"><a href="https://psx.talhakhalidmtk.me/" target="_blank" rel="noopener">psx.talhakhalidmtk.me</a></div>
             </div>
           </article>
         </div>
         <div class="grid-3">
           <article class="product">
-            <a class="shot" href="https://hisaab.talhakhalidmtk.me/" target="_blank" rel="noopener"><img src="assets/images/work/hisaab.webp" alt="Hisaab home page" width="1200" height="795" loading="lazy" decoding="async"></a>
-            <div>
+            <div class="well">
+              <picture>
+                <source media="(max-width: 760px)" srcset="assets/images/work/hisaab-phone.webp" width="860" height="485">
+                <img src="assets/images/work/hisaab.webp" alt="Hisaab home page: Know where every salary goes" width="1200" height="795" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-text">
               <h3>Hisaab</h3>
               <p class="kind">My own product, invite only</p>
-              <p class="text-sm">Private money ledger that keeps assets, loans, and expenses in one place. Splits each salary across accounts in one step, gathers card spending into a single monthly bill, and shows what is free to spend after dues.</p>
-              <p class="stack">Next.js, TypeScript, Supabase, PostgreSQL</p>
-              <div class="links"><a class="link" href="https://hisaab.talhakhalidmtk.me/" target="_blank" rel="noopener">hisaab.talhakhalidmtk.me</a></div>
+              <p class="grey">Private money ledger for assets, loans, and expenses that shows what is free to spend after dues.</p>
+              <div class="links"><a href="https://hisaab.talhakhalidmtk.me/" target="_blank" rel="noopener">hisaab.talhakhalidmtk.me</a></div>
             </div>
           </article>
           <article class="product">
-            <a class="shot" href="https://mughalcomplexgrw.com/" target="_blank" rel="noopener"><img src="assets/images/work/mughal.webp" alt="Mughal Complex home page" width="1200" height="675" loading="lazy" decoding="async"></a>
-            <div>
+            <div class="well">
+              <picture>
+                <source media="(max-width: 760px)" srcset="assets/images/work/mughal-phone.webp" width="860" height="485">
+                <img src="assets/images/work/mughal.webp" alt="Tanzeem e Mughalia Pakistan home page" width="1200" height="675" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-text">
               <h3>Mughal Complex</h3>
               <p class="kind">Community project</p>
-              <p class="text-sm">Bilingual English and Urdu website for Tanzeem e Mughalia Pakistan, a community welfare organisation. Handles membership registration, a member directory, events, and a portal connecting donors with verified people in need.</p>
-              <p class="stack">Next.js, TypeScript, Supabase, PostgreSQL</p>
-              <div class="links"><a class="link" href="https://mughalcomplexgrw.com/" target="_blank" rel="noopener">mughalcomplexgrw.com</a></div>
+              <p class="grey">English and Urdu website for Tanzeem e Mughalia Pakistan, a community welfare organisation.</p>
+              <div class="links"><a href="https://mughalcomplexgrw.com/" target="_blank" rel="noopener">mughalcomplexgrw.com</a></div>
             </div>
           </article>
           <article class="product">
-            <a class="shot" href="https://rozgar.mughalcomplexgrw.com/" target="_blank" rel="noopener"><img src="assets/images/work/rozgar.webp" alt="Mughal Rozgar home page" width="1200" height="675" loading="lazy" decoding="async"></a>
-            <div>
+            <div class="well">
+              <picture>
+                <source media="(max-width: 760px)" srcset="assets/images/work/rozgar-phone.webp" width="860" height="485">
+                <img src="assets/images/work/rozgar.webp" alt="Mughal Rozgar home page: Work that moves our community forward" width="1200" height="675" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="product-text">
               <h3>Mughal Rozgar</h3>
               <p class="kind">Community project</p>
-              <p class="text-sm">Employment portal for the same organisation, covering jobs, internships, and scholarships. Job seekers build a profile, upload a CV, and track applications. Employers post openings and review applicants after admin approval.</p>
-              <p class="stack">Next.js, TypeScript, Supabase, PostgreSQL</p>
-              <div class="links"><a class="link" href="https://rozgar.mughalcomplexgrw.com/" target="_blank" rel="noopener">rozgar.mughalcomplexgrw.com</a></div>
+              <p class="grey">Jobs, internships, and scholarships portal for the same organisation.</p>
+              <div class="links"><a href="https://rozgar.mughalcomplexgrw.com/" target="_blank" rel="noopener">rozgar.mughalcomplexgrw.com</a></div>
             </div>
           </article>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- CLIENT WORK -->
-  <section class="wrap section clients" id="clients">
-    <h2>Client work</h2>
-    <article class="client">
-      <h3 class="title">Aldar</h3>
-      <p class="text">Led the end-to-end integration architecture connecting Salesforce, Oracle, SAP, Stripe, and Azure to support retail, loyalty, education, and real estate operations. Scaled Oracle transactions to 50,000 concurrent requests across 13 schools using Salesforce Composite APIs, VM Queues, and automated error handling.</p>
-      <div class="side">
-        <p class="stack">MuleSoft, Salesforce, SAP, Oracle OIC, Azure, Stripe</p>
-        <a class="link" href="https://www.aldar.com/en/explore-aldar/live-aldar" target="_blank" rel="noopener">aldar.com</a>
-      </div>
-    </article>
-    <article class="client">
-      <h3 class="title">Sapphire Retail</h3>
-      <p class="text">Implemented a three-tier API-led architecture (System, Process, and Experience APIs) for a leading retailer. Integrated couriers, Commerce Cloud, Sales Cloud, and OMS Cloud with automated batch order processing.</p>
-      <div class="side">
-        <p class="stack">MuleSoft, Commerce Cloud, Sales Cloud, OMS Cloud</p>
-        <a class="link" href="https://pk.sapphireonline.pk/" target="_blank" rel="noopener">sapphireonline.pk</a>
-      </div>
-    </article>
-    <article class="client">
-      <h3 class="title">BoilerJuice</h3>
-      <p class="text">Delivered a Salesforce Bulk API data migration for a UK energy client. Integrated MySQL and PostgreSQL with object stores and schedulers, and deployed flows on CloudHub 2.0 with custom logging and retry mechanisms.</p>
-      <div class="side">
-        <p class="stack">MuleSoft, Salesforce Bulk API, CloudHub 2.0, PostgreSQL, MySQL</p>
-        <a class="link" href="https://www.boilerjuice.com/" target="_blank" rel="noopener">boilerjuice.com</a>
-      </div>
-    </article>
-    <div class="grid-3">
-      <article>
-        <h3>Lumina Forms</h3>
-        <p class="text-sm">Integrated Paddle &amp; Polar payment platforms with subscription-based models. Built separate Admin and User dashboards giving admins full subscription visibility and control, including enable/disable per subscription.</p>
-        <p class="stack">FastAPI, Paddle, Polar, subscriptions</p>
-        <a class="link" href="https://luminaforms.com/" target="_blank" rel="noopener">luminaforms.com</a>
-      </article>
-      <article>
-        <h3>Moara</h3>
-        <p class="text-sm">AI-powered academic research platform connecting scholarly databases with intelligent automation. Built backend with FastAPI, integrated AI-driven document processing, and engineered AWS S3 data pipelines for large-scale literature ingestion.</p>
-        <p class="stack">FastAPI, AWS S3, Gen-AI, Python</p>
-        <a class="link" href="https://www.moara.io/" target="_blank" rel="noopener">moara.io</a>
-      </article>
-      <article>
-        <h3>Datatera</h3>
-        <p class="text-sm">High-performance web scraping API using FastAPI with async processing for concurrent tasks. Extracts and transforms data from any website into unified schemas. Achieved 80% faster response times than Flask-based alternatives. Deployed on AWS EC2 with JWT authentication.</p>
-        <p class="stack">FastAPI, Selenium, AWS EC2, JWT, Swagger</p>
-        <a class="link" href="https://datatera.ai/" target="_blank" rel="noopener">datatera.ai</a>
-      </article>
-    </div>
-    <div class="earlier">
-      <h3>Earlier projects of my own</h3>
-      <div>
-        <article>
-          <h4>Grepbing EdTech</h4>
-          <p class="text-sm">AI-powered e-learning platform with personalised course recommendations, real-time feedback, and collaborative learning. Funded by the Pakistan Engineering Council (PEC).</p>
-          <p class="stack">Django, PostgreSQL, AWS EC2, ML, Celery</p>
-        </article>
-        <article>
+      <div class="more fold">
+        <h3>More projects</h3>
+        <div class="project">
+          <h4>Lumina Forms</h4>
+          <p class="grey detail">Paddle and Polar subscription payments, with admin and user dashboards.</p>
+          <a href="https://luminaforms.com/" target="_blank" rel="noopener">luminaforms.com</a>
+        </div>
+        <div class="project">
+          <h4>Moara</h4>
+          <p class="grey detail">FastAPI backend and data pipelines for an AI academic research platform.</p>
+          <a href="https://www.moara.io/" target="_blank" rel="noopener">moara.io</a>
+        </div>
+        <div class="project">
+          <h4>Datatera</h4>
+          <p class="grey detail">Web scraping API with 80% faster responses than Flask-based alternatives.</p>
+          <a href="https://datatera.ai/" target="_blank" rel="noopener">datatera.ai</a>
+        </div>
+        <div class="project">
           <h4>Coursera Scraper</h4>
-          <p class="text-sm">Scraped and structured 400,000+ courses with a fully automated refresh pipeline. Reduced manual extraction from weeks to minutes. Published as a PyPI module.</p>
-          <p class="stack">Python, Selenium, BeautifulSoup</p>
-          <a class="link" href="https://pypi.org/project/coursera-scraper/" target="_blank" rel="noopener">pypi.org</a>
-        </article>
+          <p class="grey detail">Scraped and structured 400,000+ courses. Published as a PyPI module.</p>
+          <a href="https://pypi.org/project/coursera-scraper/" target="_blank" rel="noopener">pypi.org</a>
+        </div>
+        <div class="project">
+          <h4>Grepbing EdTech</h4>
+          <p class="grey detail">AI-powered e-learning platform, funded by the Pakistan Engineering Council.</p>
+        </div>
+        <button class="toggle" type="button" aria-expanded="false" data-what="project details">Show project details</button>
       </div>
     </div>
   </section>
 
   <!-- EXPERIENCE -->
-  <section class="sheet" id="experience">
-    <div class="wrap section">
+  <section class="band" id="experience">
+    <div class="sec experience fold">
       <h2>Where I've worked</h2>
       <div class="employer">
         <h3>Systems Limited, Lahore</h3>
-        <p class="text">Associate to Senior Consultant in 3.5 years</p>
+        <p class="grey">Associate to Senior Consultant in 3.5 years</p>
       </div>
       <article class="job">
-        <p class="date now">Jan 2027 - Present</p>
-        <div>
-          <h4>Senior Consultant&nbsp;- Integration</h4>
-          <ul class="bullets">
-            <li>Deliver solution design for API-led integrations across Salesforce, Oracle, SAP, and Azure.</li>
-            <li>Standardise API security with custom MuleSoft policies and Azure Key Vault secrets across all environments.</li>
-            <li>Develop a reusable Salesforce Utility Plugin and use Composite APIs to cut delivery time, duplication, and latency.</li>
-            <li>Integrate the Dari real estate platform, automating property and transaction data sync across enterprise systems.</li>
-            <li>Implemented a common email alerting service using Anypoint MQ.</li>
-          </ul>
-        </div>
+        <p class="now">Jan 2027 – Present</p>
+        <h4>Senior Consultant - Integration</h4>
+        <p class="grey detail">Design API-led integrations across Salesforce, Oracle, SAP, and Azure, and standardise API security with custom MuleSoft policies.</p>
       </article>
       <article class="job">
-        <p class="date">Jul 2025 - Dec 2026</p>
-        <div>
-          <h4>Consultant&nbsp;- Integration</h4>
-          <ul class="bullets">
-            <li>Architected real-time integrations for the Darna Loyalty Program, mall WiFi onboarding, and Salesforce Marketing Cloud to drive instant points sync and automated campaigns.</li>
-            <li>Orchestrated multi-system workflows across Salesforce, Stripe, Oracle, SAP, and cloud databases, using VM Queues to decouple processing and automate receipt and invoice generation.</li>
-            <li>Secured CloudHub 2.0 webhook APIs with HMAC signature validation, enforced via API Manager policies.</li>
-            <li>Built cross-platform integrations linking Salesforce with Qualtrics, Azure Blob Storage, school systems (iSAMS, PowerSchool), and the Etisalat SMS Gateway.</li>
-          </ul>
-        </div>
+        <p class="grey">Jul 2025 – Dec 2026</p>
+        <h4>Consultant - Integration</h4>
+        <p class="grey detail">Built real-time integrations for the Darna Loyalty Program and workflows across Salesforce, Stripe, Oracle, and SAP.</p>
       </article>
       <article class="job">
-        <p class="date">Jul 2024 - Jun 2025</p>
-        <div>
-          <h4>Junior Consultant&nbsp;- Integration</h4>
-          <ul class="bullets">
-            <li>Engineered webhook-driven payment integrations connecting Stripe with Salesforce and Oracle for real-time ledger synchronisation and automated service request workflows.</li>
-            <li>Implemented Topic Listeners and Salesforce Platform Events for low-latency, event-driven synchronisation across Sales Cloud, Service Cloud, and enterprise databases.</li>
-            <li>Integrated courier systems with a major retail storefront to automate order fulfilment and real-time tracking.</li>
-          </ul>
-        </div>
+        <p class="grey">Jul 2024 – Jun 2025</p>
+        <h4>Junior Consultant - Integration</h4>
+        <p class="grey detail">Connected Stripe payments with Salesforce and Oracle, and couriers with a major retail storefront.</p>
       </article>
       <article class="job">
-        <p class="date">Jul 2023 - Jun 2024</p>
-        <div>
-          <h4>Associate Consultant&nbsp;- Integration</h4>
-          <ul class="bullets">
-            <li>Used Salesforce Bulk API v1 &amp; v2 in MuleSoft for high-volume data transactions and legacy database migrations.</li>
-            <li>Designed modular DataWeave transformations on canonical data models.</li>
-            <li>Built event-driven flows using Platform Events and VM Queues across CloudHub 1.0 &amp; 2.0.</li>
-          </ul>
-        </div>
+        <p class="grey">Jul 2023 – Jun 2024</p>
+        <h4>Associate Consultant - Integration</h4>
+        <p class="grey detail">Built event-driven flows on CloudHub and handled high-volume data with Salesforce Bulk API.</p>
       </article>
-      <div class="past-jobs">
+      <div class="grid-3 past">
         <article>
-          <p class="date">Jan 2023 - Jun 2023</p>
-          <h3>Associate Software Engineer</h3>
-          <p class="text-sm">Code Fulcrum, Lahore. Contract</p>
-          <ul class="bullets">
-            <li>Built Django REST Framework APIs and Selenium/Scrapy web scraping pipelines for automated data processing.</li>
-            <li>Implemented automated email and social media workflows with Django SMTP, Celery, and Tweepy.</li>
-            <li>Deployed cloud-native services on AWS EC2, SQS, and Lambda.</li>
-          </ul>
+          <p class="grey">Jan 2023 – Jun 2023</p>
+          <h4>Associate Software Engineer</h4>
+          <p>Code Fulcrum, Lahore. Contract</p>
+          <p class="grey detail">Django APIs and web scraping pipelines on AWS.</p>
         </article>
         <article>
-          <p class="date">Jun 2022 - May 2023</p>
-          <h3>Back End Developer</h3>
-          <p class="text-sm">HamsanTech, Islamabad</p>
-          <ul class="bullets">
-            <li>Developed personalised learning and recommendation engines for an EdTech platform.</li>
-            <li>Engineered asynchronous background task processing using Celery and Django Signals for real-time user profiling.</li>
-          </ul>
+          <p class="grey">Jun 2022 – May 2023</p>
+          <h4>Back End Developer</h4>
+          <p>HamsanTech, Islamabad</p>
+          <p class="grey detail">Recommendation engines for an EdTech platform.</p>
         </article>
         <article>
-          <p class="date">Jul 2022 - Aug 2022</p>
-          <h3>Jasper Developer</h3>
-          <p class="text-sm">Software Productivity Strategists (SPS), Islamabad, hybrid. Contract</p>
-          <ul class="bullets">
-            <li>Managed and maintained Jasper Reports and Java-based Web APIs for financial applications.</li>
-            <li>Developed and optimised Java backend services using Spring Boot &amp; JDBC for data processing.</li>
-            <li>Worked with Microsoft SQL Server, ensuring efficient database connectivity and query optimisation.</li>
-          </ul>
+          <p class="grey">Jul 2022 – Aug 2022</p>
+          <h4>Jasper Developer</h4>
+          <p>Software Productivity Strategists (SPS), Islamabad, hybrid. Contract</p>
+          <p class="grey detail">Jasper Reports and Java web APIs for financial applications.</p>
         </article>
       </div>
+      <button class="toggle" type="button" aria-expanded="false" data-what="role details">Show role details</button>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section class="wrap skills" id="skills">
-    <h2>What I work with</h2>
-    <div class="skill-grid">
-      <div>
-        <h3>Integration</h3>
-        <p class="main">MuleSoft Anypoint Platform, DataWeave, CloudHub 1.0 &amp; 2.0</p>
-        <p class="text-sm">API Manager, custom policies, API-led connectivity, canonical data models, event-driven architecture, Platform Events, Pub/Sub, Anypoint MQ, VM Queues, webhooks (HMAC), object stores, schedulers, ETL pipelines</p>
-      </div>
-      <div>
-        <h3>Enterprise platforms</h3>
-        <p class="main">Salesforce, Oracle, SAP, Stripe</p>
-        <p class="text-sm">Sales, Service, Marketing and Commerce Cloud, Bulk API v1 &amp; v2, Composite APIs, Oracle OIC, OMS Cloud, Qualtrics</p>
-      </div>
-      <div>
-        <h3>Backend and cloud</h3>
-        <p class="main">Python, FastAPI, Django, AWS, Azure</p>
-        <p class="text-sm">Django REST Framework, Celery, Selenium, Scrapy, REST, SOAP, Lambda, SQS, EC2, Key Vault, Blob Storage, relational databases, SQL</p>
-      </div>
-      <div>
-        <h3>DevOps and observability</h3>
-        <p class="main">Git, CI/CD, Datadog, Splunk, Postman</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CREDENTIALS -->
-  <section class="wrap section credentials" id="credentials">
-    <h2>Credentials and research</h2>
-    <div class="split">
-      <div>
-        <h3 class="title">MuleSoft Certified Developer, Level 1</h3>
-        <p class="text">Issued by Salesforce / MuleSoft</p>
-        <a class="link" href="https://www.salesforce.com/trailblazer/talhakhalidmtk" target="_blank" rel="noopener">View my Trailhead profile</a>
-        <ul class="certs">
-          <li><strong>Bachelor of Engineering in Software Engineering, CGPA 3.50/4.00</strong><span>NUST, 2019-2023</span></li>
-          <li><strong>Scrum Fundamentals Certified (SFC)</strong><span>Scrum Study, Jan 2021</span></li>
-          <li><strong>Introduction to Cyber Security</strong><span>Cisco, Dec 2022</span></li>
-        </ul>
-      </div>
-      <article id="publications">
-        <h3 class="title">Modeling and Verification of Trainify</h3>
-        <p class="text">International Journal of Emerging Multidisciplinaries, Sep 2022</p>
-        <p class="text abstract">Applied formal modeling and verification to a tennis training app, Trainify, using Uppaal. Identified safety-critical modules that could compromise player wellbeing, modelled them as timed automata, and verified correctness properties to ensure no unsafe states could occur during real-time use.</p>
-        <a class="link" href="https://www.ojs.ijemd.com/index.php/ComputerScienceAI/article/view/89" target="_blank" rel="noopener">Read the paper</a>
-      </article>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <h2>Let's work together.</h2>
-      <div class="split">
-        <p>Open to integration consulting, backend engineering roles, and interesting technical problems. Reach out directly, I respond fast.</p>
+  <!-- SKILLS AND CREDENTIALS -->
+  <section class="band" id="credentials">
+    <div class="sec credentials">
+      <h2 id="skills">What I work with</h2>
+      <dl class="skills">
+        <div><dt>Integration</dt><dd>MuleSoft Anypoint Platform, DataWeave, CloudHub&nbsp;1.0&nbsp;&amp;&nbsp;2.0</dd></div>
+        <div><dt>Enterprise platforms</dt><dd>Salesforce, Oracle, SAP, Stripe</dd></div>
+        <div><dt>Backend and cloud</dt><dd>Python, FastAPI, Django, AWS, Azure</dd></div>
+        <div><dt>DevOps and observability</dt><dd>Git, CI/CD, Datadog, Splunk, Postman</dd></div>
+      </dl>
+      <h2>Credentials and research</h2>
+      <div class="creds">
         <div>
-          <a class="email" href="mailto:talhakhalidmtk@gmail.com">talhakhalidmtk@gmail.com</a>
-          <div class="profiles">
-            <a href="https://www.linkedin.com/in/talha-khalid-mtk/" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://github.com/talhakhalidmtk" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.salesforce.com/trailblazer/talhakhalidmtk" target="_blank" rel="noopener">Trailhead</a>
-            <a href="https://wa.me/923217467512" target="_blank" rel="noopener">WhatsApp</a>
-          </div>
+          <h3>MuleSoft Certified Developer, Level 1</h3>
+          <p class="grey">Issued by Salesforce / MuleSoft</p>
+          <a href="https://www.salesforce.com/trailblazer/talhakhalidmtk" target="_blank" rel="noopener">View my Trailhead profile</a>
+          <ul class="certs">
+            <li><strong>Bachelor of Engineering in Software Engineering, CGPA 3.50/4.00</strong><span class="grey">NUST, 2019–2023</span></li>
+            <li><strong>Scrum Fundamentals Certified (SFC)</strong><span class="grey">Scrum Study, Jan 2021</span></li>
+            <li><strong>Introduction to Cyber Security</strong><span class="grey">Cisco, Dec 2022</span></li>
+          </ul>
+        </div>
+        <div id="publications">
+          <h3>Modeling and Verification of Trainify</h3>
+          <p class="grey">International Journal of Emerging Multidisciplinaries, Sep 2022</p>
+          <p class="abstract">Formal verification of a tennis training app, checking that no unsafe state can occur during use.</p>
+          <a href="https://www.ojs.ijemd.com/index.php/ComputerScienceAI/article/view/89" target="_blank" rel="noopener">Read the paper</a>
         </div>
       </div>
-      <p class="small">© 2026 Muhammad Talha Khalid. Lahore, Pakistan</p>
     </div>
   </section>
 
 </main>
+
+<!-- CONTACT -->
+<footer id="contact">
+  <div class="sec">
+    <h2>Let's work together.</h2>
+    <p>Open to integration consulting and backend engineering roles.</p>
+    <div class="contact">
+      <a class="email" href="mailto:talhakhalidmtk@gmail.com">talhakhalidmtk@gmail.com</a>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/talha-khalid-mtk/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/talhakhalidmtk" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.salesforce.com/trailblazer/talhakhalidmtk" target="_blank" rel="noopener">Trailhead</a>
+        <a href="https://wa.me/923217467512" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="legal"><svg aria-hidden="true" viewBox="4 8 87 48" width="36.2" height="20"><path fill="#fff" d="M4 8H44V18H29V56H19V18H4ZM48 8H58V56H48ZM62 32 79 8H91L74 32 91 56H79Z"/></svg><span>© 2026 Muhammad Talha Khalid. Lahore, Pakistan</span></div>
+  </div>
+</footer>
+
+<script>
+/* PHONE MENU */
+(function () {
+  const header = document.querySelector('header');
+  const button = header.querySelector('.menu-btn');
+  const setOpen = open => {
+    header.classList.toggle('menu-open', open);
+    button.setAttribute('aria-expanded', open);
+    button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  button.addEventListener('click', () => setOpen(!header.classList.contains('menu-open')));
+  header.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('click', e => { if (!header.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+})();
+
+/* SHOW AND HIDE DETAILS ON PHONES */
+document.querySelectorAll('.toggle').forEach(button => button.addEventListener('click', () => {
+  const open = button.closest('.fold').classList.toggle('open');
+  button.setAttribute('aria-expanded', open);
+  button.textContent = (open ? 'Hide ' : 'Show ') + button.dataset.what;
+}));
+</script>
 
 </body>
 </html>
